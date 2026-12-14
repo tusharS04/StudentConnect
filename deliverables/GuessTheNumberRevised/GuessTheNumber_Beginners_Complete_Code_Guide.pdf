@@ -1,0 +1,3957 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (Guess the Number Game \055 Easy English Code Guide \050Larger Text\051)
+/Author (Student Project Guide)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 7
+/Kids [ 4 0 R 11 0 R 14 0 R 17 0 R 20 0 R 23 0 R 26 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0.0 0.0 595.275591 841.889764 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 1820
+>>
+stream
+q
+q
+1.06 0.0 0.0 1.06 -18 -25 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0.4 0.439216 0.521569 rg
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 28.34646 Tm
+(1) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 645.9685 cm
+Q
+q
+1 0 0 1 65.52756 626.4685 cm
+q
+0.27451 0.443137 0.654902 rg
+BT
+1 0 0 1 0 3.5 Tm
+/F2 10 Tf
+13.5 TL
+143.4902 0 Td
+(A SIMPLE GUIDE FOR NEW CODERS) Tj
+T*
+-143.4902 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 567.4685 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 6 Tm
+/F2 27 Tf
+33 TL
+70.81224 0 Td
+(Guess the Number Game) Tj
+T*
+-70.81224 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 541.9685 cm
+q
+0.168627 0.360784 0.568627 rg
+BT
+1 0 0 1 0 -1.5 Tm
+/F1 15 Tf
+13.5 TL
+131.2202 0 Td
+(A clear guide to the Java code) Tj
+T*
+-131.2202 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 477.9685 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 23 Tm
+/F1 11 Tf
+17 TL
+-0.026908 Tw
+(This guide explains the whole game program in easy English\056 It starts with the basic ideas\054 then) Tj
+T*
+0 Tw
+106.4737 0 Td
+(explains each part of the code with small examples\056) Tj
+T*
+-106.4737 0 Td
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 420.9449 cm
+Q
+q
+1 0 0 1 65.52756 360.9449 cm
+q
+BT
+1 0 0 1 0 44.5 Tm
+139.7227 0 Td
+18 TL
+/F2 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Program file\072) Tj
+/F1 9.5 Tf
+( GuessTheNumberGame\056java) Tj
+T*
+57.01904 0 Td
+/F2 9.5 Tf
+(Language\072) Tj
+/F1 9.5 Tf
+( Java) Tj
+T*
+-22.69546 0 Td
+/F2 9.5 Tf
+(Window tools\072) Tj
+/F1 9.5 Tf
+( Java Swing) Tj
+T*
+-174.0462 0 Td
+ET
+Q
+Q
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 21 re
+f*
+n
+0 822.8898 595.2756 19 re
+f*
+0.4 0.439216 0.521569 rg
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+BT
+1 0 0 1 534.4127 10 Tm
+(1) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Symbol
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0.0 0.0 595.275591 841.889764 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 13 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 8861
+>>
+stream
+q
+q
+1.06 0.0 0.0 1.06 -18 -25 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0.4 0.439216 0.521569 rg
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 28.34646 Tm
+(2) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 761.0315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(1\056 What does the game do\077) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 724.0315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 17.5 Tm
+/F1 9.5 Tf
+13.5 TL
+(The computer picks a secret whole number from 1 to 100\056 You type a number and press Guess\056 The game) Tj
+T*
+(tells you if your number is too small or too big\056 If you find the secret number\054 you win\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 704.5315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 4 Tm
+/F1 9.5 Tf
+13.5 TL
+(The game also counts your valid guesses\056 Press New Game to play again with a new secret number\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 59.52756 663.5315 cm
+q
+0.933333 0.956863 0.984314 rg
+n
+0 35 476.2205 -35 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 8 1 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F2 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Think of a friend hiding a number\056) Tj
+/F1 9.5 Tf
+( You say a number\056 Your friend says \223higher\224 or \223lower\056\224 This program is) Tj
+T*
+(like that friend\056 The screen is where you talk to it\056) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+0 35 m
+476.2205 35 l
+S
+n
+0 0 m
+476.2205 0 l
+S
+n
+0 0 m
+0 35 l
+S
+n
+476.2205 0 m
+476.2205 35 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 65.52756 658.5315 cm
+Q
+q
+1 0 0 1 65.52756 636.5315 cm
+q
+0.168627 0.360784 0.568627 rg
+BT
+1 0 0 1 0 2.5 Tm
+/F2 11.5 Tf
+14 TL
+(What is a program\077) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 603.5315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 17.5 Tm
+/F1 9.5 Tf
+13.5 TL
+(A program is a set of steps for a computer\056 The computer follows each step in order\056 It cannot guess what we) Tj
+T*
+(mean\054 so the steps must be clear\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 581.5315 cm
+q
+0.168627 0.360784 0.568627 rg
+BT
+1 0 0 1 0 2.5 Tm
+/F2 11.5 Tf
+14 TL
+(What is a window\077) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 548.5315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 17.5 Tm
+/F1 9.5 Tf
+13.5 TL
+(The game screen is a window\056 It has words\054 a typing box\054 and buttons\056 These parts are called the user) Tj
+T*
+(interface\056 Java Swing is a set of ready\055made tools for making such windows\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 526.5315 cm
+q
+0.168627 0.360784 0.568627 rg
+BT
+1 0 0 1 0 2.5 Tm
+/F2 11.5 Tf
+14 TL
+(The game in one line) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 507.0315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 9.5 Tf
+13.5 TL
+(Open the game ) Tj
+/F3 9.5 Tf
+13.5 TL
+(\256) Tj
+/F2 9.5 Tf
+13.5 TL
+( pick a secret ) Tj
+/F3 9.5 Tf
+13.5 TL
+(\256) Tj
+/F2 9.5 Tf
+13.5 TL
+( read a guess ) Tj
+/F3 9.5 Tf
+13.5 TL
+(\256) Tj
+/F2 9.5 Tf
+13.5 TL
+( check it ) Tj
+/F3 9.5 Tf
+13.5 TL
+(\256) Tj
+/F2 9.5 Tf
+13.5 TL
+( give a clue ) Tj
+/F3 9.5 Tf
+13.5 TL
+(\256) Tj
+/F2 9.5 Tf
+13.5 TL
+( play again or finish\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 480.0315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(2\056 Small coding ideas) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 344.0315 cm
+q
+0.917647 0.941176 0.968627 rg
+n
+0 126 476.2205 -21 re
+f*
+0 0 0 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+q
+1 0 0 1 6 110 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Word) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 91.03937 110 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Easy meaning) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 275.2913 110 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(In this game) Tj
+T*
+ET
+Q
+Q
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 6 89 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Class) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 91.03937 89 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(A plan for making a thing) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 275.2913 89 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(The plan for the game window) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Object) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 91.03937 68 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(A thing made from a plan) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 275.2913 68 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(The window on your screen) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Variable) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 91.03937 47 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(A named box that holds a value) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 275.2913 47 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(secretNumber holds the answer) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Method) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 91.03937 26 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(A named set of steps for one job) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 275.2913 26 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(checkGuess checks your guess) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Event) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 91.03937 5 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Something the player does) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 275.2913 5 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Clicking a button or pressing Enter) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.843137 0.878431 0.917647 RG
+0.4 w
+n
+0 126 m
+476.2205 126 l
+S
+n
+0 0 m
+476.2205 0 l
+S
+n
+0 0 m
+0 126 l
+S
+n
+476.2205 0 m
+476.2205 126 l
+S
+n
+0 105 m
+476.2205 105 l
+S
+n
+0 84 m
+476.2205 84 l
+S
+n
+0 63 m
+476.2205 63 l
+S
+n
+0 42 m
+476.2205 42 l
+S
+n
+0 21 m
+476.2205 21 l
+S
+n
+85.03937 0 m
+85.03937 126 l
+S
+n
+269.2913 0 m
+269.2913 126 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 65.52756 337.0315 cm
+Q
+q
+1 0 0 1 65.52756 317.5315 cm
+q
+BT
+1 0 0 1 0 4 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(An ) Tj
+/F2 9.5 Tf
+(int) Tj
+/F1 9.5 Tf
+( is a whole number\054 like 42\056 A ) Tj
+/F2 9.5 Tf
+(String) Tj
+/F1 9.5 Tf
+( is text\054 like \223Too high\056\224 A ) Tj
+/F2 9.5 Tf
+(boolean) Tj
+/F1 9.5 Tf
+( is either true or false\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 284.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(An ) Tj
+/F2 9.5 Tf
+(if) Tj
+/F1 9.5 Tf
+( statement asks a question\056 The computer does one thing if the answer is yes\054 and another thing if the) Tj
+T*
+(answer is no\056 This is how the game chooses which clue to show\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 251.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(An ) Tj
+/F2 9.5 Tf
+(event listener) Tj
+/F1 9.5 Tf
+( waits for something to happen\056 It is like a doorbell\056 When a player clicks Guess\054 the listener) Tj
+T*
+(asks the game to check the guess\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 232.0315 cm
+q
+BT
+1 0 0 1 0 4 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(A Java ) Tj
+/F2 9.5 Tf
+(package) Tj
+/F1 9.5 Tf
+( is a group of tools\056 An ) Tj
+/F2 9.5 Tf
+(import) Tj
+/F1 9.5 Tf
+( line tells Java which tools this file needs\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 205.0315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(3\056 The imports and the game plan) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 109.5315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 78 Tm
+/F4 7.5 Tf
+9.5 TL
+(import javax\056swing\056JButton\073) Tj
+T*
+(import javax\056swing\056JFrame\073) Tj
+T*
+(import javax\056swing\056JLabel\073) Tj
+T*
+(import javax\056swing\056JPanel\073) Tj
+T*
+(import javax\056swing\056JTextField\073) Tj
+T*
+(import javax\056swing\056SwingUtilities\073) Tj
+T*
+(import java\056awt\056BorderLayout\073) Tj
+T*
+(import java\056awt\056GridLayout\073) Tj
+T*
+(import java\056util\056Random\073) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 61.0315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 31 Tm
+/F1 9.5 Tf
+13.5 TL
+(These lines bring in the tools the game uses\056 JFrame makes the main window\056 JPanel holds other screen) Tj
+T*
+(parts\056 JLabel shows words\056 JTextField lets the player type\056 JButton makes a button\056 GridLayout and) Tj
+T*
+-0.097969 Tw
+(BorderLayout place things on the screen\056 Random picks a secret number\056 SwingUtilities helps start the window) Tj
+T*
+0 Tw
+ET
+Q
+Q
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 21 re
+f*
+n
+0 822.8898 595.2756 19 re
+f*
+0.4 0.439216 0.521569 rg
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 10 Tm
+(2) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0.0 0.0 595.275591 841.889764 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 16 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 7467
+>>
+stream
+q
+q
+1.06 0.0 0.0 1.06 -18 -25 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0.4 0.439216 0.521569 rg
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 28.34646 Tm
+(3) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 768.5315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 4 Tm
+/F1 9.5 Tf
+13.5 TL
+(safely\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 743.5315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 11.5 Tm
+/F4 7.5 Tf
+9.5 TL
+(\057\052\052 A simple number guessing game built with standard Java Swing components\056 \052\057) Tj
+T*
+(public class GuessTheNumberGame extends JFrame \173) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 722.0315 cm
+q
+BT
+1 0 0 1 0 4 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(The words between ) Tj
+/F4 9.5 Tf
+(\057\052\052) Tj
+/F1 9.5 Tf
+( and ) Tj
+/F4 9.5 Tf
+(\052\057) Tj
+/F1 9.5 Tf
+( are a note for people\056 Java ignores this note\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 689.0315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(public class GuessTheNumberGame) Tj
+/F1 9.5 Tf
+( starts the plan\054 or class\054 for this game\056 The name must match the) Tj
+T*
+(file name\056 ) Tj
+/F4 9.5 Tf
+(extends JFrame) Tj
+/F1 9.5 Tf
+( means this game is also a window\056 It gets window features from JFrame\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 669.5315 cm
+q
+BT
+1 0 0 1 0 4 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(The opening brace ) Tj
+/F4 9.5 Tf
+(\173) Tj
+/F1 9.5 Tf
+( starts the class\056 The closing brace ) Tj
+/F4 9.5 Tf
+(\175) Tj
+/F1 9.5 Tf
+( ends it\056 Braces keep related code together\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 642.5315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(4\056 The game settings and its parts) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 613.5315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 11.5 Tm
+/F4 7.5 Tf
+9.5 TL
+(private static final int MIN\137NUMBER \075 1\073) Tj
+T*
+(private static final int MAX\137NUMBER \075 100\073) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 578.5315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 17.5 Tm
+/F1 9.5 Tf
+13.5 TL
+(These set the smallest and largest numbers the player can use\056 The words are in capital letters because these) Tj
+T*
+(settings should stay the same\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 545.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(int) Tj
+/F1 9.5 Tf
+( means a whole number\056 ) Tj
+/F4 9.5 Tf
+(private) Tj
+/F1 9.5 Tf
+( means the value belongs inside this game\056 ) Tj
+/F4 9.5 Tf
+(final) Tj
+/F1 9.5 Tf
+( means it should not) Tj
+T*
+(be changed\056 ) Tj
+/F4 9.5 Tf
+(static) Tj
+/F1 9.5 Tf
+( means it is a setting for the class\054 not a value for one screen part\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 482.5315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 49.5 Tm
+/F4 7.5 Tf
+9.5 TL
+(private final Random random \075 new Random\050\051\073) Tj
+T*
+(private final JTextField guessField \075 new JTextField\05010\051\073) Tj
+T*
+(private final JLabel messageLabel \075 new JLabel\050\042Enter a number from 1 to 100\056\042\051\073) Tj
+T*
+(private final JLabel attemptsLabel \075 new JLabel\050\042Attempts\072 0\042\051\073) Tj
+T*
+(private final JButton guessButton \075 new JButton\050\042Guess\042\051\073) Tj
+T*
+(private final JButton newGameButton \075 new JButton\050\042New Game\042\051\073) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 434.0315 cm
+q
+BT
+1 0 0 1 0 31 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Each line makes one game part and gives it a name\056 The typing box is called ) Tj
+/F4 9.5 Tf
+(guessField) Tj
+/F1 9.5 Tf
+(\056 The message) Tj
+T*
+(words are in ) Tj
+/F4 9.5 Tf
+(messageLabel) Tj
+/F1 9.5 Tf
+(\056 The count is in ) Tj
+/F4 9.5 Tf
+(attemptsLabel) Tj
+/F1 9.5 Tf
+(\056 The two buttons say Guess and New Game\056) Tj
+T*
+(The Random tool is called ) Tj
+/F4 9.5 Tf
+(random) Tj
+/F1 9.5 Tf
+(\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 401.0315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(The word ) Tj
+/F4 9.5 Tf
+(new) Tj
+/F1 9.5 Tf
+( means \223make a new one\056\224 For example\054 ) Tj
+/F4 9.5 Tf
+(new JButton\050\042Guess\042\051) Tj
+/F1 9.5 Tf
+( makes a button with the) Tj
+T*
+(word Guess on it\056 The number 10 sets an approximate width for the typing box\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 368.0315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(The word ) Tj
+/F4 9.5 Tf
+(final) Tj
+/F1 9.5 Tf
+( here means the variable keeps pointing to the same button or label\056 The words shown on a) Tj
+T*
+(label can still change\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 343.0315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 11.5 Tm
+/F4 7.5 Tf
+9.5 TL
+(private int secretNumber\073) Tj
+T*
+(private int attempts\073) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 308.0315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(These are two changing number boxes\056 ) Tj
+/F4 9.5 Tf
+(secretNumber) Tj
+/F1 9.5 Tf
+( remembers the answer for this round\056 ) Tj
+/F4 9.5 Tf
+(attempts) Tj
+/F1 9.5 Tf
+T*
+(remembers how many good guesses were made\056 They can change when a new game starts\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 281.0315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(5\056 Making the window) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 147.5315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 116 Tm
+/F4 7.5 Tf
+9.5 TL
+(public GuessTheNumberGame\050\051 \173) Tj
+T*
+(    super\050\042Guess the Number Game\042\051\073) Tj
+T*
+(    setDefaultCloseOperation\050JFrame\056EXIT\137ON\137CLOSE\051\073) Tj
+T*
+T*
+(    JPanel gamePanel \075 new JPanel\050new GridLayout\0500\054 1\054 6\054 6\051\051\073) Tj
+T*
+(    gamePanel\056add\050new JLabel\050\042Guess a number between 1 and 100\072\042\051\051\073) Tj
+T*
+(    gamePanel\056add\050guessField\051\073) Tj
+T*
+(    gamePanel\056add\050guessButton\051\073) Tj
+T*
+(    gamePanel\056add\050messageLabel\051\073) Tj
+T*
+(    gamePanel\056add\050attemptsLabel\051\073) Tj
+T*
+(    gamePanel\056add\050newGameButton\051\073) Tj
+T*
+T*
+(    add\050gamePanel\054 BorderLayout\056CENTER\051\073) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 126.0315 cm
+q
+BT
+1 0 0 1 0 4 Tm
+-0.069978 Tw
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(This part is called the ) Tj
+/F2 9.5 Tf
+(constructor) Tj
+/F1 9.5 Tf
+(\056 It runs when the game window is made\056 It sets up the window and its parts\056) Tj
+T*
+0 Tw
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 93.0315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(super\050\056\056\056\051) Tj
+/F1 9.5 Tf
+( gives the window its title\056 ) Tj
+/F4 9.5 Tf
+(setDefaultCloseOperation) Tj
+/F1 9.5 Tf
+( tells the computer to stop the game) Tj
+T*
+(when the player closes the window\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 60.0315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 17.5 Tm
+/F1 9.5 Tf
+13.5 TL
+(The game makes one panel\054 like a tray\056 GridLayout puts things in a grid\056 Here\054 there is one column\054 so each) Tj
+T*
+(part sits below the part before it\056 The two 6s leave small gaps between parts\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 21 re
+f*
+n
+0 822.8898 595.2756 19 re
+f*
+0.4 0.439216 0.521569 rg
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 10 Tm
+(3) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+16 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/Contents 18 0 R
+/MediaBox [ 0.0 0.0 595.275591 841.889764 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 19 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 6561
+>>
+stream
+q
+q
+1.06 0.0 0.0 1.06 -18 -25 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0.4 0.439216 0.521569 rg
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 28.34646 Tm
+(4) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 755.0315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Each ) Tj
+/F4 9.5 Tf
+(gamePanel\056add\050\056\056\056\051) Tj
+/F1 9.5 Tf
+( puts one part on the tray\056 The parts are added in this order\072 instruction\054 typing) Tj
+T*
+(box\054 Guess button\054 message\054 guess count\054 New Game button\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 722.0315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 17.5 Tm
+/F1 9.5 Tf
+13.5 TL
+(The last line puts this tray in the middle of the window\056 BorderLayout is the rule used to place the tray in the) Tj
+T*
+(window\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 700.0315 cm
+q
+0.168627 0.360784 0.568627 rg
+BT
+1 0 0 1 0 2.5 Tm
+/F2 11.5 Tf
+14 TL
+(What happens when the player acts\077) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 667.5315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 21 Tm
+/F4 7.5 Tf
+9.5 TL
+(guessButton\056addActionListener\050event \055\076 checkGuess\050\051\051\073) Tj
+T*
+(guessField\056addActionListener\050event \055\076 checkGuess\050\051\051\073) Tj
+T*
+(newGameButton\056addActionListener\050event \055\076 startNewGame\050\051\051\073) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 632.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(These lines connect actions to jobs\056 Click Guess and ) Tj
+/F4 9.5 Tf
+(checkGuess\050\051) Tj
+/F1 9.5 Tf
+( runs\056 Press Enter in the typing box and) Tj
+T*
+(the same job runs\056 Click New Game and ) Tj
+/F4 9.5 Tf
+(startNewGame\050\051) Tj
+/F1 9.5 Tf
+( runs\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 599.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(The arrow ) Tj
+/F4 9.5 Tf
+(\055\076) Tj
+/F1 9.5 Tf
+( means \223when this happens\054 do this\056\224 The word ) Tj
+/F4 9.5 Tf
+(event) Tj
+/F1 9.5 Tf
+( holds details about the click or key press\056) Tj
+T*
+(This game does not need to use those details\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 566.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(setSize\050360\054 260\051) Tj
+/F1 9.5 Tf
+( sets the window size\056 ) Tj
+/F4 9.5 Tf
+(setLocationRelativeTo\050null\051) Tj
+/F1 9.5 Tf
+( puts it in the middle of the) Tj
+T*
+(screen\056 Then the constructor starts a new game so the window is ready to use\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 539.5315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(6\056 Reading and checking a guess) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 434.5315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 87.5 Tm
+/F4 7.5 Tf
+9.5 TL
+(private void checkGuess\050\051 \173) Tj
+T*
+(    String input \075 guessField\056getText\050\051\056trim\050\051\073) Tj
+T*
+(    int guess\073) Tj
+T*
+T*
+(    try \173) Tj
+T*
+(        guess \075 Integer\056parseInt\050input\051\073) Tj
+T*
+(    \175 catch \050NumberFormatException exception\051 \173) Tj
+T*
+(        messageLabel\056setText\050\042Enter a whole number\056\042\051\073) Tj
+T*
+(        return\073) Tj
+T*
+(    \175) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 399.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(This method does the work when the player makes a guess\056 The word ) Tj
+/F4 9.5 Tf
+(void) Tj
+/F1 9.5 Tf
+( means it does not send an) Tj
+T*
+(answer back\056 It just does its job\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 366.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(getText\050\051) Tj
+/F1 9.5 Tf
+( reads what the player typed\056 ) Tj
+/F4 9.5 Tf
+(trim\050\051) Tj
+/F1 9.5 Tf
+( removes spaces from the start and end\056 The result is saved) Tj
+T*
+(as text in a box called ) Tj
+/F4 9.5 Tf
+(input) Tj
+/F1 9.5 Tf
+(\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 333.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(The next line makes a whole\055number box called ) Tj
+/F4 9.5 Tf
+(guess) Tj
+/F1 9.5 Tf
+(\056 The program tries to turn the text into a number with) Tj
+T*
+/F4 9.5 Tf
+(Integer\056parseInt\050input\051) Tj
+/F1 9.5 Tf
+(\056 Text \22342\224 becomes the number 42\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 59.52756 292.5315 cm
+q
+0.933333 0.956863 0.984314 rg
+n
+0 35 476.2205 -35 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 8 1 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F2 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(If the player types words\054) Tj
+/F1 9.5 Tf
+( Java cannot turn them into a whole number\056 The ) Tj
+/F4 9.5 Tf
+(catch) Tj
+/F1 9.5 Tf
+( part shows a helpful) Tj
+T*
+(message\056 ) Tj
+/F4 9.5 Tf
+(return) Tj
+/F1 9.5 Tf
+( means \223stop this job here\056\224 The bad text is not checked as a guess\056) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+0 35 m
+476.2205 35 l
+S
+n
+0 0 m
+476.2205 0 l
+S
+n
+0 0 m
+0 35 l
+S
+n
+476.2205 0 m
+476.2205 35 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 65.52756 287.5315 cm
+Q
+q
+1 0 0 1 65.52756 265.5315 cm
+q
+0.168627 0.360784 0.568627 rg
+BT
+1 0 0 1 0 2.5 Tm
+/F2 11.5 Tf
+14 TL
+(Only allow numbers from 1 to 100) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 223.5315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 30.5 Tm
+/F4 7.5 Tf
+9.5 TL
+(if \050guess \074 MIN\137NUMBER \174\174 guess \076 MAX\137NUMBER\051 \173) Tj
+T*
+(    messageLabel\056setText\050\042Choose a number from 1 to 100\056\042\051\073) Tj
+T*
+(    return\073) Tj
+T*
+(\175) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 188.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+-0.119047 Tw
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(This asks\072 \223Is the guess below 1 OR above 100\077\224 The two bars ) Tj
+/F4 9.5 Tf
+(\174\174) Tj
+/F1 9.5 Tf
+( mean OR\056 The signs ) Tj
+/F4 9.5 Tf
+(\074) Tj
+/F1 9.5 Tf
+( and ) Tj
+/F4 9.5 Tf
+(\076) Tj
+/F1 9.5 Tf
+( mean \223smaller) Tj
+T*
+0 Tw
+(than\224 and \223bigger than\056\224) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 155.5315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 17.5 Tm
+/F1 9.5 Tf
+13.5 TL
+(If the number is outside the range\054 the game shows a reminder and stops checking this guess\056 So 0 and 101) Tj
+T*
+(do not count as tries\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 21 re
+f*
+n
+0 822.8898 595.2756 19 re
+f*
+0.4 0.439216 0.521569 rg
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 10 Tm
+(4) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/Contents 21 0 R
+/MediaBox [ 0.0 0.0 595.275591 841.889764 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 22 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+21 0 obj
+<<
+/Length 7025
+>>
+stream
+q
+q
+1.06 0.0 0.0 1.06 -18 -25 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0.4 0.439216 0.521569 rg
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 28.34646 Tm
+(5) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 761.0315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(7\056 Counting and comparing) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 637.0315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 106.5 Tm
+/F4 7.5 Tf
+9.5 TL
+(attempts\053\053\073) Tj
+T*
+(attemptsLabel\056setText\050\042Attempts\072 \042 \053 attempts\051\073) Tj
+T*
+T*
+(if \050guess \074 secretNumber\051 \173) Tj
+T*
+(    messageLabel\056setText\050\042Too low\056 Try a higher number\056\042\051\073) Tj
+T*
+(\175 else if \050guess \076 secretNumber\051 \173) Tj
+T*
+(    messageLabel\056setText\050\042Too high\056 Try a lower number\056\042\051\073) Tj
+T*
+(\175 else \173) Tj
+T*
+(    messageLabel\056setText\050\042Correct\041 You guessed the number\056\042\051\073) Tj
+T*
+(    guessButton\056setEnabled\050false\051\073) Tj
+T*
+(    guessField\056setEnabled\050false\051\073) Tj
+T*
+(\175) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 602.0315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(This part runs only when the player typed a whole number from 1 to 100\056 ) Tj
+/F4 9.5 Tf
+(attempts\053\053) Tj
+/F1 9.5 Tf
+( adds 1 to the count\056 It) Tj
+T*
+(is a short way to say \223add one to attempts\056\224) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 569.0315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(The plus sign joins pieces of text\056 If the count is 1\054 ) Tj
+/F4 9.5 Tf
+(\042Attempts\072 \042 \053 attempts) Tj
+/F1 9.5 Tf
+( becomes \223Attempts\072 1\056\224 The) Tj
+T*
+(label then shows this new text\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 522.5315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 31 Tm
+/F1 9.5 Tf
+13.5 TL
+(The game compares the guess and the secret answer\056 If the guess is smaller\054 it says to try a bigger number\056 If) Tj
+T*
+(the guess is bigger\054 it says to try a smaller number\056 If neither is true\054 the two numbers are the same\054 so the) Tj
+T*
+(player wins\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 489.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+-0.104884 Tw
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(After a win\054 ) Tj
+/F4 9.5 Tf
+(setEnabled\050false\051) Tj
+/F1 9.5 Tf
+( turns off the Guess button and typing box\056 This stops more guesses\056 A new) Tj
+T*
+0 Tw
+(game turns them on again\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 59.52756 448.5315 cm
+q
+0.933333 0.956863 0.984314 rg
+n
+0 35 476.2205 -35 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 8 1 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F2 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Example\072 the answer is 42\056) Tj
+/F1 9.5 Tf
+( The player types 70\056 The game counts one try and says \223Too high\056\224 The next) Tj
+T*
+(guess is 42\056 The game counts two tries and says it is correct\056) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+0 35 m
+476.2205 35 l
+S
+n
+0 0 m
+476.2205 0 l
+S
+n
+0 0 m
+0 35 l
+S
+n
+476.2205 0 m
+476.2205 35 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 65.52756 443.5315 cm
+Q
+q
+1 0 0 1 65.52756 422.5315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(8\056 Starting a new round) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 317.5315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 87.5 Tm
+/F4 7.5 Tf
+9.5 TL
+(private void startNewGame\050\051 \173) Tj
+T*
+(    secretNumber \075 random\056nextInt\050MAX\137NUMBER \055 MIN\137NUMBER \053 1\051 \053 MIN\137NUMBER\073) Tj
+T*
+(    attempts \075 0\073) Tj
+T*
+(    attemptsLabel\056setText\050\042Attempts\072 0\042\051\073) Tj
+T*
+(    messageLabel\056setText\050\042Enter a number from 1 to 100\056\042\051\073) Tj
+T*
+(    guessField\056setText\050\042\042\051\073) Tj
+T*
+(    guessButton\056setEnabled\050true\051\073) Tj
+T*
+(    guessField\056setEnabled\050true\051\073) Tj
+T*
+(    guessField\056requestFocusInWindow\050\051\073) Tj
+T*
+(\175) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 296.0315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 4 Tm
+/F1 9.5 Tf
+13.5 TL
+(This method sets up a fresh round\056 It runs when the game first opens and when New Game is clicked\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 274.0315 cm
+q
+0.168627 0.360784 0.568627 rg
+BT
+1 0 0 1 0 2.5 Tm
+/F2 11.5 Tf
+14 TL
+(How does it pick a number\077) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 241.0315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(nextInt\050n\051) Tj
+/F1 9.5 Tf
+( picks a number starting at 0 and ending one number before n\056 Here\054 100 minus 1 plus 1 equals) Tj
+T*
+(100\056 So ) Tj
+/F4 9.5 Tf
+(nextInt\050100\051) Tj
+/F1 9.5 Tf
+( can pick 0 through 99\056 Adding 1 changes that to 1 through 100\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 59.52756 213.5315 cm
+q
+0.933333 0.956863 0.984314 rg
+n
+0 21.5 476.2205 -21.5 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 8 1 cm
+q
+BT
+1 0 0 1 0 4 Tm
+-0.06676 Tw
+13.5 TL
+/F2 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Small example\072) Tj
+/F1 9.5 Tf
+( To pick from 1 to 5\054 ) Tj
+/F4 9.5 Tf
+(nextInt\0505\051) Tj
+/F1 9.5 Tf
+( picks 0\054 1\054 2\054 3\054 or 4\056 Add 1 and the result is 1\054 2\054 3\054 4\054 or 5\056) Tj
+T*
+0 Tw
+ET
+Q
+Q
+q
+1 J
+1 j
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+0 21.5 m
+476.2205 21.5 l
+S
+n
+0 0 m
+476.2205 0 l
+S
+n
+0 0 m
+0 21.5 l
+S
+n
+476.2205 0 m
+476.2205 21.5 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 65.52756 208.5315 cm
+Q
+q
+1 0 0 1 65.52756 175.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Then the method sets the guess count to zero\054 changes the labels back to their first words\054 and empties the) Tj
+T*
+(typing box\056 The empty text ) Tj
+/F4 9.5 Tf
+(\042\042) Tj
+/F1 9.5 Tf
+( means nothing is in the box\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 142.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(setEnabled\050true\051) Tj
+/F1 9.5 Tf
+( turns the button and typing box on\056 This is needed after a win\054 when those parts were) Tj
+T*
+(turned off\056 ) Tj
+/F4 9.5 Tf
+(requestFocusInWindow\050\051) Tj
+/F1 9.5 Tf
+( puts the typing cursor in the box so the player can start typing\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 115.5315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(9\056 Where the program starts) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 77.0315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 21 Tm
+/F4 7.5 Tf
+9.5 TL
+(public static void main\050String\133\135 args\051 \173) Tj
+T*
+(    SwingUtilities\056invokeLater\050\050\051 \055\076 new GuessTheNumberGame\050\051\056setVisible\050true\051\051\073) Tj
+T*
+(\175) Tj
+T*
+ET
+Q
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 21 re
+f*
+n
+0 822.8898 595.2756 19 re
+f*
+0.4 0.439216 0.521569 rg
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 10 Tm
+(5) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+22 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+23 0 obj
+<<
+/Contents 24 0 R
+/MediaBox [ 0.0 0.0 595.275591 841.889764 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 25 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+24 0 obj
+<<
+/Length 8950
+>>
+stream
+q
+q
+1.06 0.0 0.0 1.06 -18 -25 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0.4 0.439216 0.521569 rg
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 28.34646 Tm
+(6) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 755.0315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+-0.026344 Tw
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(main) Tj
+/F1 9.5 Tf
+( is where Java starts running the program\056 This special method name must be written this way for Java to) Tj
+T*
+0 Tw
+(find it\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 708.5315 cm
+q
+BT
+1 0 0 1 0 31 Tm
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(public) Tj
+/F1 9.5 Tf
+( lets Java reach this method\056 ) Tj
+/F4 9.5 Tf
+(static) Tj
+/F1 9.5 Tf
+( lets Java start it before making a game window\056 ) Tj
+/F4 9.5 Tf
+(void) Tj
+/F1 9.5 Tf
+( means it) Tj
+T*
+(does not give back a value\056 The words inside ) Tj
+/F4 9.5 Tf
+(String\133\135 args) Tj
+/F1 9.5 Tf
+( are extra start\055up words\073 this game does not) Tj
+T*
+(use them\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 675.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+-0.016073 Tw
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(SwingUtilities\056invokeLater\050\056\056\056\051) Tj
+/F1 9.5 Tf
+( puts the window work in Swing\222s waiting line\056 This is the safe way to) Tj
+T*
+0 Tw
+(start a Swing window\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 642.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(new GuessTheNumberGame\050\051) Tj
+/F1 9.5 Tf
+( makes the game window\056 This runs the constructor and sets up a new round\056) Tj
+T*
+/F4 9.5 Tf
+(setVisible\050true\051) Tj
+/F1 9.5 Tf
+( then shows the window\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 620.5315 cm
+q
+0.168627 0.360784 0.568627 rg
+BT
+1 0 0 1 0 2.5 Tm
+/F2 11.5 Tf
+14 TL
+(Small marks in Java) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 490.5315 cm
+q
+0.917647 0.941176 0.968627 rg
+n
+0 126 476.2205 -21 re
+f*
+0 0 0 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+q
+1 0 0 1 6 110 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Mark) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 68.3622 110 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(What it does) Tj
+T*
+ET
+Q
+Q
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 6 89 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(\073) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 68.3622 89 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Ends most instructions\054 like a full stop\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(\173 \175) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 68.3622 68 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Shows where a group of instructions starts and ends\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(\050 \051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 68.3622 47 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Holds information for a method or a question\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 68.3622 26 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Lets code use a part of an object\054 such as getText\050\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(\075) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 68.3622 5 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Puts a value into a variable\056) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.843137 0.878431 0.917647 RG
+0.4 w
+n
+0 126 m
+476.2205 126 l
+S
+n
+0 0 m
+476.2205 0 l
+S
+n
+0 0 m
+0 126 l
+S
+n
+476.2205 0 m
+476.2205 126 l
+S
+n
+0 105 m
+476.2205 105 l
+S
+n
+0 84 m
+476.2205 84 l
+S
+n
+0 63 m
+476.2205 63 l
+S
+n
+0 42 m
+476.2205 42 l
+S
+n
+0 21 m
+476.2205 21 l
+S
+n
+62.3622 0 m
+62.3622 126 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 65.52756 483.5315 cm
+Q
+q
+1 0 0 1 65.52756 462.5315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(10\056 One round\054 step by step) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 439.0315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 4 Tm
+/F1 9.5 Tf
+13.5 TL
+(Let us pretend the secret number is 42\056 The player cannot see this secret\056 The game keeps it in its memory\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 286.0315 cm
+q
+0.917647 0.941176 0.968627 rg
+n
+0 147 476.2205 -21 re
+f*
+0 0 0 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+q
+1 0 0 1 6 131 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Player does this) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 131 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Game does this) Tj
+T*
+ET
+Q
+Q
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 6 110 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Types \223hello\224) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 110 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(It asks for a whole number\056 The try count stays at 0\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 89 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Types 0) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 89 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(It asks for a number from 1 to 100\056 The count stays at 0\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Types 70) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 68 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(It counts 1 try and says to try lower\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Types 30) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 47 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(It counts 1 more try and says to try higher\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Types 42) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 26 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(It counts 1 more try\054 says correct\054 and turns off the guess box and button\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Clicks New Game) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 133.5591 5 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(It picks another secret\054 clears the count and box\054 and turns the controls on\056) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.843137 0.878431 0.917647 RG
+0.4 w
+n
+0 147 m
+476.2205 147 l
+S
+n
+0 0 m
+476.2205 0 l
+S
+n
+0 0 m
+0 147 l
+S
+n
+476.2205 0 m
+476.2205 147 l
+S
+n
+0 126 m
+476.2205 126 l
+S
+n
+0 105 m
+476.2205 105 l
+S
+n
+0 84 m
+476.2205 84 l
+S
+n
+0 63 m
+476.2205 63 l
+S
+n
+0 42 m
+476.2205 42 l
+S
+n
+0 21 m
+476.2205 21 l
+S
+n
+127.5591 0 m
+127.5591 147 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 65.52756 279.0315 cm
+Q
+q
+1 0 0 1 65.52756 246.0315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 17.5 Tm
+/F1 9.5 Tf
+13.5 TL
+(Only guesses that are whole numbers from 1 to 100 are counted\056 Words and out\055of\055range numbers do not) Tj
+T*
+(count because the method stops before adding to the count\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 219.0315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(11\056 How to run the game) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 168.5315 cm
+q
+BT
+1 0 0 1 0 31 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Save the code in a file named ) Tj
+/F4 9.5 Tf
+(GuessTheNumberGame\056java) Tj
+/F1 9.5 Tf
+(\056 The file name must match the class name\056 You) Tj
+T*
+(also need the Java Development Kit \050JDK\051\056 The JDK has a tool that changes the code into a form Java can) Tj
+T*
+(run\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 149.0315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 4 Tm
+/F1 9.5 Tf
+13.5 TL
+(Open a command window in the folder where the file is saved\056 Type this to build the game\072) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 133.5315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 2 Tm
+/F4 7.5 Tf
+9.5 TL
+(javac GuessTheNumberGame\056java) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 98.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F4 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(javac) Tj
+/F1 9.5 Tf
+( is the Java builder\056 If it shows an error\054 read the line number\056 Look for a missing semicolon\054 a spelling) Tj
+T*
+(mistake\054 or a brace in the wrong place\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 79.0315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 4 Tm
+/F1 9.5 Tf
+13.5 TL
+(After it builds\054 type this to open the game\072) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 63.5315 cm
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 5 2 Tm
+/F4 7.5 Tf
+9.5 TL
+(java GuessTheNumberGame) Tj
+T*
+ET
+Q
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 21 re
+f*
+n
+0 822.8898 595.2756 19 re
+f*
+0.4 0.439216 0.521569 rg
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 10 Tm
+(6) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+25 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+26 0 obj
+<<
+/Contents 27 0 R
+/MediaBox [ 0.0 0.0 595.275591 841.889764 ]
+/Resources <<
+/Font <<
+/F1 6 0 R
+/F1-0 28 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+27 0 obj
+<<
+/Length 6009
+>>
+stream
+q
+q
+1.06 0.0 0.0 1.06 -18 -25 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0.4 0.439216 0.521569 rg
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 28.34646 Tm
+(7) Tj
+T*
+ET
+Q
+q
+1 0 0 1 65.52756 768.5315 cm
+q
+BT
+1 0 0 1 0 4 Tm
+13.5 TL
+/F1 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Do not add ) Tj
+/F4 9.5 Tf
+(\056java) Tj
+/F1 9.5 Tf
+( to this second command\056 It tells Java to run the game\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 746.5315 cm
+q
+0.168627 0.360784 0.568627 rg
+BT
+1 0 0 1 0 2.5 Tm
+/F2 11.5 Tf
+14 TL
+(Quick answers) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 713.5315 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+13.5 TL
+/F2 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Why does Java read the guess as text first\077) Tj
+/F1 9.5 Tf
+( The box can hold letters too\054 so the game must turn the text) Tj
+T*
+(into a number\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 694.0315 cm
+q
+BT
+1 0 0 1 0 4 Tm
+13.5 TL
+/F2 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Why does Enter work\077) Tj
+/F1 9.5 Tf
+( The Enter key is connected to the same check job as the Guess button\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 674.5315 cm
+q
+BT
+1 0 0 1 0 4 Tm
+13.5 TL
+/F2 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Why can I not see the secret\077) Tj
+/F1 9.5 Tf
+( The game uses it to compare guesses\054 but never prints it on the screen\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 655.0315 cm
+q
+BT
+1 0 0 1 0 4 Tm
+13.5 TL
+/F2 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Can the secret be 1 or 100\077) Tj
+/F1 9.5 Tf
+( Yes\056 Both are part of the range\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 635.5315 cm
+q
+BT
+1 0 0 1 0 4 Tm
+13.5 TL
+/F2 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(Does New Game close the program\077) Tj
+/F1 9.5 Tf
+( No\056 It clears the old round and starts a new one in the same window\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 608.5315 cm
+q
+0.094118 0.211765 0.368627 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 17 Tf
+21 TL
+(12\056 A short map of the code) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 65.52756 451.5315 cm
+q
+0.917647 0.941176 0.968627 rg
+n
+0 147 476.2205 -21 re
+f*
+0 0 0 rg
+BT
+/F2 10 Tf
+12 TL
+ET
+q
+1 0 0 1 6 131 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Code part) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 142.063 131 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Job it does) Tj
+T*
+ET
+Q
+Q
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 6 110 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Imports) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 142.063 110 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Bring in the tools the game needs\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 89 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Class and saved values) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 142.063 89 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Describe the window and remember the secret and count\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 68 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Constructor) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 142.063 68 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Make the screen and connect the buttons\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 47 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(checkGuess\050\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 142.063 47 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Read and check a guess\054 count it\054 and show a clue\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 26 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(startNewGame\050\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 142.063 26 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Pick a new secret and clear the old round\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(main\050\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 142.063 5 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 2.6 Tm
+/F1 8.4 Tf
+11 TL
+(Start the game and show the window\056) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.843137 0.878431 0.917647 RG
+0.4 w
+n
+0 147 m
+476.2205 147 l
+S
+n
+0 0 m
+476.2205 0 l
+S
+n
+0 0 m
+0 147 l
+S
+n
+476.2205 0 m
+476.2205 147 l
+S
+n
+0 126 m
+476.2205 126 l
+S
+n
+0 105 m
+476.2205 105 l
+S
+n
+0 84 m
+476.2205 84 l
+S
+n
+0 63 m
+476.2205 63 l
+S
+n
+0 42 m
+476.2205 42 l
+S
+n
+0 21 m
+476.2205 21 l
+S
+n
+136.063 0 m
+136.063 147 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 65.52756 444.5315 cm
+Q
+q
+1 0 0 1 65.52756 411.5315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 17.5 Tm
+/F1 9.5 Tf
+13.5 TL
+(This small game uses ideas found in many programs\072 it remembers values\054 follows steps\054 makes choices\054) Tj
+T*
+(waits for clicks\054 and shows messages on a screen\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 59.52756 370.5315 cm
+q
+0.933333 0.956863 0.984314 rg
+n
+0 35 476.2205 -35 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 8 1 cm
+q
+BT
+1 0 0 1 0 17.5 Tm
+-0.008956 Tw
+13.5 TL
+/F2 9.5 Tf
+0.14902 0.196078 0.266667 rg
+(To learn\072) Tj
+/F1 9.5 Tf
+( Read one small part at a time\056 Say what it does in your own words\056 Then try changing a setting\054 like) Tj
+T*
+0 Tw
+(the smallest or largest number\054 and see where that setting is used\056) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.843137 0.878431 0.917647 RG
+0.5 w
+n
+0 35 m
+476.2205 35 l
+S
+n
+0 0 m
+476.2205 0 l
+S
+n
+0 0 m
+0 35 l
+S
+n
+476.2205 0 m
+476.2205 35 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 65.52756 365.5315 cm
+Q
+q
+1 0 0 1 65.52756 332.5315 cm
+q
+0.14902 0.196078 0.266667 rg
+BT
+1 0 0 1 0 17.5 Tm
+/F1 9.5 Tf
+13.5 TL
+(This guide describes the game code in the attached project report\056 It explains what the code does now\056 It does) Tj
+T*
+(not add features that are not in the game\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 21 re
+f*
+n
+0 822.8898 595.2756 19 re
+f*
+0.4 0.439216 0.521569 rg
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.843137 0.878431 0.917647 RG
+n
+56.69291 805.0394 m
+538.5827 805.0394 l
+S
+BT
+1 0 0 1 56.69291 813.5433 Tm
+(GUESS THE NUMBER GAME \174 EASY CODE GUIDE) Tj
+T*
+ET
+BT
+1 0 0 1 534.4127 10 Tm
+(7) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+28 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 29
+0000000000 65535 f 
+0000000015 00000 n 
+0000000166 00000 n 
+0000000267 00000 n 
+0000000316 00000 n 
+0000000588 00000 n 
+0000002460 00000 n 
+0000002567 00000 n 
+0000002674 00000 n 
+0000002786 00000 n 
+0000002863 00000 n 
+0000002969 00000 n 
+0000003244 00000 n 
+0000012158 00000 n 
+0000012266 00000 n 
+0000012541 00000 n 
+0000020061 00000 n 
+0000020169 00000 n 
+0000020444 00000 n 
+0000027058 00000 n 
+0000027166 00000 n 
+0000027441 00000 n 
+0000034519 00000 n 
+0000034627 00000 n 
+0000034902 00000 n 
+0000043905 00000 n 
+0000044013 00000 n 
+0000044288 00000 n 
+0000050350 00000 n 
+trailer
+<<
+/Size 29
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+50458
+%%EOF

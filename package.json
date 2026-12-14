@@ -1,0 +1,29 @@
+{
+  "name": "studentconnect",
+  "version": "0.1.0",
+  "private": true,
+  "description": "StudentConnect modular monolith and web client",
+  "workspaces": [
+    "apps/backend",
+    "apps/frontend"
+  ],
+  "scripts": {
+    "dev:backend": "npm run dev --workspace=@studentconnect/backend",
+    "dev:frontend": "npm run dev --workspace=@studentconnect/frontend",
+    "dev:worker": "npm run dev:worker --workspace=@studentconnect/backend",
+    "infra:up": "docker compose up -d",
+    "infra:down": "docker compose down",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.5.3"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

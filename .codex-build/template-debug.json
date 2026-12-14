@@ -1,0 +1,3739 @@
+slide9 objects [
+  {
+    "id": "sh/1cfmhgne",
+    "kind": "shape",
+    "name": "Rectangle 1",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1279.68,
+      "height": 720
+    }
+  },
+  {
+    "id": "sh/0b65obm9",
+    "kind": "shape",
+    "name": "Connector 2",
+    "position": {
+      "left": 20.16,
+      "top": 225.6,
+      "width": 7.68,
+      "height": 96
+    }
+  },
+  {
+    "id": "sh/nex4jq5k",
+    "kind": "shape",
+    "name": "Connector 3",
+    "position": {
+      "left": 18.24,
+      "top": 321.6,
+      "width": 9.6,
+      "height": 96
+    }
+  },
+  {
+    "id": "sh/mdonql4z",
+    "kind": "shape",
+    "name": "Connector 4",
+    "position": {
+      "left": 18.24,
+      "top": 417.6,
+      "width": 9.6,
+      "height": 96
+    }
+  },
+  {
+    "id": "sh/9gzml0nq",
+    "kind": "shape",
+    "name": "Connector 5",
+    "position": {
+      "left": 20.16,
+      "top": 513.6,
+      "width": 7.68,
+      "height": 91.2
+    }
+  },
+  {
+    "id": "sh/ofq5svm5",
+    "kind": "shape",
+    "name": "Oval 6",
+    "position": {
+      "left": 16.32,
+      "top": 221.76,
+      "width": 7.68,
+      "height": 7.68
+    }
+  },
+  {
+    "id": "sh/bih4na5w",
+    "kind": "shape",
+    "name": "Oval 7",
+    "position": {
+      "left": 24,
+      "top": 317.76,
+      "width": 7.68,
+      "height": 7.68
+    }
+  },
+  {
+    "id": "sh/ah8nu54b",
+    "kind": "shape",
+    "name": "Oval 8",
+    "position": {
+      "left": 14.4,
+      "top": 413.76,
+      "width": 7.68,
+      "height": 7.68
+    }
+  },
+  {
+    "id": "sh/oza1gfyh",
+    "kind": "shape",
+    "name": "Oval 9",
+    "position": {
+      "left": 24,
+      "top": 509.76,
+      "width": 7.68,
+      "height": 7.68
+    }
+  },
+  {
+    "id": "sh/p0ji9kf2",
+    "kind": "shape",
+    "name": "Oval 10",
+    "position": {
+      "left": 16.32,
+      "top": 600.96,
+      "width": 7.68,
+      "height": 7.68
+    }
+  },
+  {
+    "id": "sh/2xsjepgb",
+    "kind": "shape",
+    "name": "Connector 11",
+    "position": {
+      "left": 1248,
+      "top": 168,
+      "width": 7.68,
+      "height": 91.2
+    }
+  },
+  {
+    "id": "sh/3y107axw",
+    "kind": "shape",
+    "name": "Connector 12",
+    "position": {
+      "left": 1248,
+      "top": 259.2,
+      "width": 9.6,
+      "height": 91.2
+    }
+  },
+  {
+    "id": "sh/cnu1kzyd",
+    "kind": "shape",
+    "name": "Connector 13",
+    "position": {
+      "left": 1248.96,
+      "top": 350.4,
+      "width": 8.64,
+      "height": 91.2
+    }
+  },
+  {
+    "id": "sh/do3id4fy",
+    "kind": "shape",
+    "name": "Oval 14",
+    "position": {
+      "left": 1251.84,
+      "top": 164.16,
+      "width": 7.68,
+      "height": 7.68
+    }
+  },
+  {
+    "id": "sh/qlcjipgn",
+    "kind": "shape",
+    "name": "Oval 15",
+    "position": {
+      "left": 1244.16,
+      "top": 255.36,
+      "width": 7.68,
+      "height": 7.68
+    }
+  },
+  {
+    "id": "sh/bml0buxs",
+    "kind": "shape",
+    "name": "Oval 16",
+    "position": {
+      "left": 1253.76,
+      "top": 346.56,
+      "width": 7.68,
+      "height": 7.68
+    }
+  },
+  {
+    "id": "sh/0ru1ozyp",
+    "kind": "shape",
+    "name": "Oval 17",
+    "position": {
+      "left": 1245.12,
+      "top": 437.76,
+      "width": 7.68,
+      "height": 7.68
+    }
+  },
+  {
+    "id": "sh/lsn2h4fa",
+    "kind": "shape",
+    "name": "Pentagon 18",
+    "position": {
+      "left": 1108.8,
+      "top": 475.2,
+      "width": 240,
+      "height": 240
+    }
+  },
+  {
+    "id": "sh/98ji147e",
+    "kind": "shape",
+    "name": "Connector 19",
+    "position": {
+      "left": 1012.8,
+      "top": 523.2,
+      "width": 72,
+      "height": 48
+    }
+  },
+  {
+    "id": "sh/87a18zqt",
+    "kind": "shape",
+    "name": "Connector 20",
+    "position": {
+      "left": 1084.8,
+      "top": 523.2,
+      "width": 72,
+      "height": 43.2
+    }
+  },
+  {
+    "id": "sh/76h0zup8",
+    "kind": "shape",
+    "name": "Connector 21",
+    "position": {
+      "left": 1156.8,
+      "top": 508.8,
+      "width": 54.72,
+      "height": 57.6
+    }
+  },
+  {
+    "id": "sh/ml8j6p8n",
+    "kind": "shape",
+    "name": "Connector 22",
+    "position": {
+      "left": 1156.8,
+      "top": 566.4,
+      "width": 62.4,
+      "height": 33.6
+    }
+  },
+  {
+    "id": "sh/hcji5o7a",
+    "kind": "shape",
+    "name": "Connector 23",
+    "position": {
+      "left": 1123.2,
+      "top": 566.4,
+      "width": 33.6,
+      "height": 55.68
+    }
+  },
+  {
+    "id": "sh/wba1cjqp",
+    "kind": "shape",
+    "name": "Connector 24",
+    "position": {
+      "left": 1036.8,
+      "top": 622.08,
+      "width": 86.4,
+      "height": 1.92
+    }
+  },
+  {
+    "id": "sh/va103ep4",
+    "kind": "shape",
+    "name": "Connector 25",
+    "position": {
+      "left": 1012.8,
+      "top": 571.2,
+      "width": 24,
+      "height": 52.8
+    }
+  },
+  {
+    "id": "sh/u9sja98z",
+    "kind": "shape",
+    "name": "Connector 26",
+    "position": {
+      "left": 1084.8,
+      "top": 523.2,
+      "width": 38.4,
+      "height": 98.88
+    }
+  },
+  {
+    "id": "sh/xgzitk76",
+    "kind": "shape",
+    "name": "Oval 27",
+    "position": {
+      "left": 1008.48,
+      "top": 566.88,
+      "width": 8.64,
+      "height": 8.64
+    }
+  },
+  {
+    "id": "sh/cf6h0fql",
+    "kind": "shape",
+    "name": "Oval 28",
+    "position": {
+      "left": 1080.48,
+      "top": 518.88,
+      "width": 8.64,
+      "height": 8.64
+    }
+  },
+  {
+    "id": "sh/2l4faloj",
+    "kind": "shape",
+    "name": "Oval 29",
+    "position": {
+      "left": 1152.48,
+      "top": 562.08,
+      "width": 8.64,
+      "height": 8.64
+    }
+  },
+  {
+    "id": "sh/nmdg3q54",
+    "kind": "shape",
+    "name": "Oval 30",
+    "position": {
+      "left": 1207.2,
+      "top": 504.48,
+      "width": 8.64,
+      "height": 8.64
+    }
+  },
+  {
+    "id": "sh/onmxcv69",
+    "kind": "shape",
+    "name": "Oval 31",
+    "position": {
+      "left": 1214.88,
+      "top": 595.68,
+      "width": 8.64,
+      "height": 8.64
+    }
+  },
+  {
+    "id": "sh/pofy50nu",
+    "kind": "shape",
+    "name": "Oval 32",
+    "position": {
+      "left": 1118.88,
+      "top": 617.76,
+      "width": 8.64,
+      "height": 8.64
+    }
+  },
+  {
+    "id": "sh/apofe5of",
+    "kind": "shape",
+    "name": "Oval 33",
+    "position": {
+      "left": 1032.48,
+      "top": 619.68,
+      "width": 8.64,
+      "height": 8.64
+    }
+  },
+  {
+    "id": "sh/bqxg7q50",
+    "kind": "shape",
+    "name": "Oval 34",
+    "position": {
+      "left": 1143.55,
+      "top": 117.12,
+      "width": 20.24,
+      "height": 25
+    }
+  },
+  {
+    "id": "sh/cr6xgv6l",
+    "kind": "shape",
+    "name": "Rounded Rectangle 35",
+    "position": {
+      "left": 1137.6,
+      "top": 132.6,
+      "width": 32.14,
+      "height": 26.19
+    }
+  },
+  {
+    "id": "sh/xcfy90n6",
+    "kind": "shape",
+    "name": "Oval 36",
+    "position": {
+      "left": 1150.99,
+      "top": 142.12,
+      "width": 5.36,
+      "height": 5.36
+    }
+  },
+  {
+    "id": "sh/qtkf21ob",
+    "kind": "shape",
+    "name": "Oval 37",
+    "position": {
+      "left": 1194.43,
+      "top": 117.12,
+      "width": 20.24,
+      "height": 25
+    }
+  },
+  {
+    "id": "sh/rutwv65w",
+    "kind": "shape",
+    "name": "Rounded Rectangle 38",
+    "position": {
+      "left": 1188.48,
+      "top": 132.6,
+      "width": 32.14,
+      "height": 26.19
+    }
+  },
+  {
+    "id": "sh/7y14jyd8",
+    "kind": "shape",
+    "name": "Oval 39",
+    "position": {
+      "left": 1201.87,
+      "top": 142.12,
+      "width": 5.36,
+      "height": 5.36
+    }
+  },
+  {
+    "id": "sh/mdsnatcn",
+    "kind": "shape",
+    "name": "Rectangle 40",
+    "position": {
+      "left": 0,
+      "top": 0,
+      "width": 1279.68,
+      "height": 11.52
+    }
+  },
+  {
+    "id": "sh/903ml8be",
+    "kind": "textbox",
+    "name": "TextBox 41",
+    "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "position": {
+      "left": 52.8,
+      "top": 32.64,
+      "width": 1008,
+      "height": 38.4
+    }
+  },
+  {
+    "id": "im/z25w3i14",
+    "kind": "image",
+    "name": "Picture 42",
+    "position": {
+      "left": 1145.28,
+      "top": 24.96,
+      "width": 81.6,
+      "height": 81.6
+    }
+  },
+  {
+    "id": "sh/v2l4nitk",
+    "kind": "shape",
+    "name": "Rectangle 43",
+    "position": {
+      "left": 52.8,
+      "top": 664.32,
+      "width": 1174.08,
+      "height": 1.92
+    }
+  },
+  {
+    "id": "sh/u1cnedcz",
+    "kind": "textbox",
+    "name": "TextBox 44",
+    "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+    "position": {
+      "left": 52.8,
+      "top": 677.76,
+      "width": 864,
+      "height": 33.6
+    }
+  },
+  {
+    "id": "sh/h43mp8ba",
+    "kind": "textbox",
+    "name": "TextBox 45",
+    "text": "09",
+    "position": {
+      "left": 1130.88,
+      "top": 677.76,
+      "width": 96,
+      "height": 33.6
+    }
+  },
+  {
+    "id": "sh/w3u5g3u5",
+    "kind": "textbox",
+    "name": "TextBox 46",
+    "text": "Data analysis and findings",
+    "position": {
+      "left": 52.8,
+      "top": 113.28,
+      "width": 1075.2,
+      "height": 81.6
+    }
+  },
+  {
+    "id": "tb/cvqt4zyt",
+    "kind": "table",
+    "name": "Table 47",
+    "text": "Approach\tTrust basis\tBreach containment\tUser friction\tComplexity\nTraditional perimeter\tNetwork location\tWeak — flat inside\tLow (VPN login)\tLow\nMicro-segmentation\tWorkload identity\tStrong — small zones\tVery low\tHigh\nContinuous authentication\tIdentity + device + risk\tStrong — session checks\tMedium (MFA prompts)\tMedium\nPolicy engines\tPer-request policy\tStrongest — deny by default\tLow–medium\tHigh",
+    "position": {
+      "left": 52.8,
+      "top": 190.08,
+      "width": 1174.08,
+      "height": 196.8
+    }
+  },
+  {
+    "id": "sh/i5cnidcv",
+    "kind": "textbox",
+    "name": "TextBox 48",
+    "text": "Illustrative relative comparison based on documented behaviour — not vendor benchmark data",
+    "position": {
+      "left": 52.8,
+      "top": 405.12,
+      "width": 758.4,
+      "height": 33.6
+    }
+  },
+  {
+    "id": "sh/0bel8na9",
+    "kind": "shape",
+    "name": "Rectangle 49",
+    "position": {
+      "left": 62.4,
+      "top": 447.36,
+      "width": 26.88,
+      "height": 19.2
+    }
+  },
+  {
+    "id": "sh/1wnm1sru",
+    "kind": "textbox",
+    "name": "TextBox 50",
+    "text": "Security strength",
+    "position": {
+      "left": 96.96,
+      "top": 443.52,
+      "width": 211.2,
+      "height": 28.8
+    }
+  },
+  {
+    "id": "sh/e9w36ds3",
+    "kind": "shape",
+    "name": "Rectangle 51",
+    "position": {
+      "left": 307.2,
+      "top": 447.36,
+      "width": 26.88,
+      "height": 19.2
+    }
+  },
+  {
+    "id": "sh/fa54zi9o",
+    "kind": "textbox",
+    "name": "TextBox 52",
+    "text": "Usability",
+    "position": {
+      "left": 341.76,
+      "top": 443.52,
+      "width": 211.2,
+      "height": 28.8
+    }
+  },
+  {
+    "id": "sh/s7el4nax",
+    "kind": "shape",
+    "name": "Rectangle 53",
+    "position": {
+      "left": 552,
+      "top": 447.36,
+      "width": 26.88,
+      "height": 19.2
+    }
+  },
+  {
+    "id": "sh/t8nmx8ri",
+    "kind": "textbox",
+    "name": "TextBox 54",
+    "text": "Ease of deployment",
+    "position": {
+      "left": 586.56,
+      "top": 443.52,
+      "width": 211.2,
+      "height": 28.8
+    }
+  },
+  {
+    "id": "sh/65c32ds7",
+    "kind": "shape",
+    "name": "Rectangle 55",
+    "position": {
+      "left": 81.6,
+      "top": 573.5,
+      "width": 32.64,
+      "height": 29.38
+    }
+  },
+  {
+    "id": "sh/r654vi9c",
+    "kind": "shape",
+    "name": "Rectangle 56",
+    "position": {
+      "left": 120,
+      "top": 524.54,
+      "width": 32.64,
+      "height": 78.34
+    }
+  },
+  {
+    "id": "sh/43ul03a1",
+    "kind": "shape",
+    "name": "Rectangle 57",
+    "position": {
+      "left": 158.4,
+      "top": 514.75,
+      "width": 32.64,
+      "height": 88.13
+    }
+  },
+  {
+    "id": "sh/5432t8rm",
+    "kind": "textbox",
+    "name": "TextBox 58",
+    "text": "Perimeter",
+    "position": {
+      "left": 60.48,
+      "top": 607.68,
+      "width": 158.4,
+      "height": 52.8
+    }
+  },
+  {
+    "id": "sh/l0v2x4ja",
+    "kind": "shape",
+    "name": "Rectangle 59",
+    "position": {
+      "left": 268.8,
+      "top": 524.54,
+      "width": 32.64,
+      "height": 78.34
+    }
+  },
+  {
+    "id": "sh/kzm14z2p",
+    "kind": "shape",
+    "name": "Rectangle 60",
+    "position": {
+      "left": 307.2,
+      "top": 534.34,
+      "width": 32.64,
+      "height": 68.54
+    }
+  },
+  {
+    "id": "sh/jyd0vu14",
+    "kind": "shape",
+    "name": "Rectangle 61",
+    "position": {
+      "left": 345.6,
+      "top": 553.92,
+      "width": 32.64,
+      "height": 48.96
+    }
+  },
+  {
+    "id": "sh/yx4j2pkj",
+    "kind": "textbox",
+    "name": "TextBox 62",
+    "text": "Micro-seg.",
+    "position": {
+      "left": 247.68,
+      "top": 607.68,
+      "width": 158.4,
+      "height": 52.8
+    }
+  },
+  {
+    "id": "sh/xwvitkje",
+    "kind": "shape",
+    "name": "Rectangle 63",
+    "position": {
+      "left": 456,
+      "top": 524.54,
+      "width": 32.64,
+      "height": 78.34
+    }
+  },
+  {
+    "id": "sh/wvm10f2t",
+    "kind": "shape",
+    "name": "Rectangle 64",
+    "position": {
+      "left": 494.4,
+      "top": 544.13,
+      "width": 32.64,
+      "height": 58.75
+    }
+  },
+  {
+    "id": "sh/but0ra18",
+    "kind": "shape",
+    "name": "Rectangle 65",
+    "position": {
+      "left": 532.8,
+      "top": 544.13,
+      "width": 32.64,
+      "height": 58.75
+    }
+  },
+  {
+    "id": "sh/atkjypkn",
+    "kind": "textbox",
+    "name": "TextBox 66",
+    "text": "Continuous auth.",
+    "position": {
+      "left": 434.88,
+      "top": 607.68,
+      "width": 158.4,
+      "height": 52.8
+    }
+  },
+  {
+    "id": "sh/hsf25oji",
+    "kind": "shape",
+    "name": "Rectangle 67",
+    "position": {
+      "left": 643.2,
+      "top": 514.75,
+      "width": 32.64,
+      "height": 88.13
+    }
+  },
+  {
+    "id": "sh/gr61cj2x",
+    "kind": "shape",
+    "name": "Rectangle 68",
+    "position": {
+      "left": 681.6,
+      "top": 534.34,
+      "width": 32.64,
+      "height": 68.54
+    }
+  },
+  {
+    "id": "sh/ed0z6l0f",
+    "kind": "shape",
+    "name": "Rectangle 69",
+    "position": {
+      "left": 720,
+      "top": 563.71,
+      "width": 32.64,
+      "height": 39.17
+    }
+  },
+  {
+    "id": "sh/ze9gzqh0",
+    "kind": "textbox",
+    "name": "TextBox 70",
+    "text": "Policy engines",
+    "position": {
+      "left": 622.08,
+      "top": 607.68,
+      "width": 158.4,
+      "height": 52.8
+    }
+  },
+  {
+    "id": "sh/0zih8bil",
+    "kind": "shape",
+    "name": "Connector 71",
+    "position": {
+      "left": 62.4,
+      "top": 602.88,
+      "width": 739.2,
+      "height": 0
+    }
+  },
+  {
+    "id": "sh/10ry1gz6",
+    "kind": "textbox",
+    "name": "TextBox 72",
+    "text": "Key observation: policy engines and micro-segmentation contain breaches best; the perimeter is easiest to deploy but weakest once breached.\nIllustrative relative comparison based on documented behaviour — not vendor benchmark data.",
+    "position": {
+      "left": 840,
+      "top": 436.8,
+      "width": 388.8,
+      "height": 211.2
+    }
+  }
+]
+slide 9 collections {
+  "shapes": [
+    {
+      "name": "Rectangle 1",
+      "text": "",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "width": 1279.68,
+        "height": 720
+      }
+    },
+    {
+      "name": "Connector 2",
+      "text": "",
+      "position": {
+        "left": 20.16,
+        "top": 225.6,
+        "width": 7.680000000000001,
+        "height": 96
+      }
+    },
+    {
+      "name": "Connector 3",
+      "text": "",
+      "position": {
+        "left": 18.240000000000002,
+        "top": 321.6,
+        "width": 9.6,
+        "height": 95.99989501312336,
+        "horizontalFlip": true
+      }
+    },
+    {
+      "name": "Connector 4",
+      "text": "",
+      "position": {
+        "left": 18.240000000000002,
+        "top": 417.5998950131234,
+        "width": 9.6,
+        "height": 96.00010498687665
+      }
+    },
+    {
+      "name": "Connector 5",
+      "text": "",
+      "position": {
+        "left": 20.16,
+        "top": 513.6,
+        "width": 7.680000000000001,
+        "height": 91.2,
+        "horizontalFlip": true
+      }
+    },
+    {
+      "name": "Oval 6",
+      "text": "",
+      "position": {
+        "left": 16.32,
+        "top": 221.76000000000002,
+        "width": 7.680000000000001,
+        "height": 7.680000000000001
+      }
+    },
+    {
+      "name": "Oval 7",
+      "text": "",
+      "position": {
+        "left": 23.99989501312336,
+        "top": 317.76,
+        "width": 7.680000000000001,
+        "height": 7.680000000000001
+      }
+    },
+    {
+      "name": "Oval 8",
+      "text": "",
+      "position": {
+        "left": 14.4,
+        "top": 413.75989501312336,
+        "width": 7.680000000000001,
+        "height": 7.680000000000001
+      }
+    },
+    {
+      "name": "Oval 9",
+      "text": "",
+      "position": {
+        "left": 23.99989501312336,
+        "top": 509.76,
+        "width": 7.680000000000001,
+        "height": 7.680000000000001
+      }
+    },
+    {
+      "name": "Oval 10",
+      "text": "",
+      "position": {
+        "left": 16.32,
+        "top": 600.96,
+        "width": 7.680000000000001,
+        "height": 7.680000000000001
+      }
+    },
+    {
+      "name": "Connector 11",
+      "text": "",
+      "position": {
+        "left": 1248,
+        "top": 168,
+        "width": 7.680000000000001,
+        "height": 91.2,
+        "horizontalFlip": true
+      }
+    },
+    {
+      "name": "Connector 12",
+      "text": "",
+      "position": {
+        "left": 1248,
+        "top": 259.2,
+        "width": 9.6,
+        "height": 91.2
+      }
+    },
+    {
+      "name": "Connector 13",
+      "text": "",
+      "position": {
+        "left": 1248.96,
+        "top": 350.40000000000003,
+        "width": 8.64,
+        "height": 91.2,
+        "horizontalFlip": true
+      }
+    },
+    {
+      "name": "Oval 14",
+      "text": "",
+      "position": {
+        "left": 1251.8400000000001,
+        "top": 164.16,
+        "width": 7.680000000000001,
+        "height": 7.680000000000001
+      }
+    },
+    {
+      "name": "Oval 15",
+      "text": "",
+      "position": {
+        "left": 1244.16,
+        "top": 255.36,
+        "width": 7.680000000000001,
+        "height": 7.680000000000001
+      }
+    },
+    {
+      "name": "Oval 16",
+      "text": "",
+      "position": {
+        "left": 1253.76,
+        "top": 346.56,
+        "width": 7.680000000000001,
+        "height": 7.680000000000001
+      }
+    },
+    {
+      "name": "Oval 17",
+      "text": "",
+      "position": {
+        "left": 1245.1200000000001,
+        "top": 437.75989501312336,
+        "width": 7.680000000000001,
+        "height": 7.680000000000001
+      }
+    },
+    {
+      "name": "Pentagon 18",
+      "text": "",
+      "position": {
+        "left": 1108.8,
+        "top": 475.20000000000005,
+        "width": 240,
+        "height": 240,
+        "rotation": 90
+      }
+    },
+    {
+      "name": "Connector 19",
+      "text": "",
+      "position": {
+        "left": 1012.8000000000001,
+        "top": 523.2,
+        "width": 72,
+        "height": 48,
+        "verticalFlip": true
+      }
+    },
+    {
+      "name": "Connector 20",
+      "text": "",
+      "position": {
+        "left": 1084.8,
+        "top": 523.2,
+        "width": 72,
+        "height": 43.2
+      }
+    },
+    {
+      "name": "Connector 21",
+      "text": "",
+      "position": {
+        "left": 1156.8,
+        "top": 508.8,
+        "width": 54.72,
+        "height": 57.6,
+        "verticalFlip": true
+      }
+    },
+    {
+      "name": "Connector 22",
+      "text": "",
+      "position": {
+        "left": 1156.8,
+        "top": 566.4,
+        "width": 62.400000000000006,
+        "height": 33.6
+      }
+    },
+    {
+      "name": "Connector 23",
+      "text": "",
+      "position": {
+        "left": 1123.2,
+        "top": 566.4,
+        "width": 33.6,
+        "height": 55.68,
+        "horizontalFlip": true
+      }
+    },
+    {
+      "name": "Connector 24",
+      "text": "",
+      "position": {
+        "left": 1036.8,
+        "top": 622.08,
+        "width": 86.4,
+        "height": 1.9200000000000002,
+        "horizontalFlip": true
+      }
+    },
+    {
+      "name": "Connector 25",
+      "text": "",
+      "position": {
+        "left": 1012.8000000000001,
+        "top": 571.2,
+        "width": 24,
+        "height": 52.800000000000004
+      }
+    },
+    {
+      "name": "Connector 26",
+      "text": "",
+      "position": {
+        "left": 1084.8,
+        "top": 523.2,
+        "width": 38.4,
+        "height": 98.88000000000001
+      }
+    },
+    {
+      "name": "Oval 27",
+      "text": "",
+      "position": {
+        "left": 1008.48,
+        "top": 566.88,
+        "width": 8.64,
+        "height": 8.64
+      }
+    },
+    {
+      "name": "Oval 28",
+      "text": "",
+      "position": {
+        "left": 1080.48,
+        "top": 518.88,
+        "width": 8.64,
+        "height": 8.64
+      }
+    },
+    {
+      "name": "Oval 29",
+      "text": "",
+      "position": {
+        "left": 1152.48,
+        "top": 562.08,
+        "width": 8.64,
+        "height": 8.64
+      }
+    },
+    {
+      "name": "Oval 30",
+      "text": "",
+      "position": {
+        "left": 1207.2,
+        "top": 504.48,
+        "width": 8.64,
+        "height": 8.64
+      }
+    },
+    {
+      "name": "Oval 31",
+      "text": "",
+      "position": {
+        "left": 1214.88,
+        "top": 595.6800000000001,
+        "width": 8.64,
+        "height": 8.64
+      }
+    },
+    {
+      "name": "Oval 32",
+      "text": "",
+      "position": {
+        "left": 1118.88,
+        "top": 617.76,
+        "width": 8.64,
+        "height": 8.64
+      }
+    },
+    {
+      "name": "Oval 33",
+      "text": "",
+      "position": {
+        "left": 1032.48,
+        "top": 619.6800000000001,
+        "width": 8.64,
+        "height": 8.64
+      }
+    },
+    {
+      "name": "Oval 34",
+      "text": "",
+      "position": {
+        "left": 1143.5519160104986,
+        "top": 117.12,
+        "width": 20.23674540682415,
+        "height": 24.998320209973755
+      }
+    },
+    {
+      "name": "Rounded Rectangle 35",
+      "text": "",
+      "position": {
+        "left": 1137.6000000000001,
+        "top": 132.59517060367455,
+        "width": 32.140787401574805,
+        "height": 26.188766404199477
+      }
+    },
+    {
+      "name": "Oval 36",
+      "text": "",
+      "position": {
+        "left": 1150.9919160104987,
+        "top": 142.11832020997375,
+        "width": 5.356745406824147,
+        "height": 5.356745406824147
+      }
+    },
+    {
+      "name": "Oval 37",
+      "text": "",
+      "position": {
+        "left": 1194.4319160104988,
+        "top": 117.12,
+        "width": 20.23674540682415,
+        "height": 24.998320209973755
+      }
+    },
+    {
+      "name": "Rounded Rectangle 38",
+      "text": "",
+      "position": {
+        "left": 1188.48,
+        "top": 132.59517060367455,
+        "width": 32.140787401574805,
+        "height": 26.188766404199477
+      }
+    },
+    {
+      "name": "Oval 39",
+      "text": "",
+      "position": {
+        "left": 1201.8719160104988,
+        "top": 142.11832020997375,
+        "width": 5.356745406824147,
+        "height": 5.356745406824147
+      }
+    },
+    {
+      "name": "Rectangle 40",
+      "text": "",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "width": 1279.68,
+        "height": 11.52
+      }
+    },
+    {
+      "name": "TextBox 41",
+      "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+      "position": {
+        "left": 52.800000000000004,
+        "top": 32.64,
+        "width": 1008,
+        "height": 38.4
+      }
+    },
+    {
+      "name": "Rectangle 43",
+      "text": "",
+      "position": {
+        "left": 52.800000000000004,
+        "top": 664.32,
+        "width": 1174.0800000000002,
+        "height": 1.9200000000000002
+      }
+    },
+    {
+      "name": "TextBox 44",
+      "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+      "position": {
+        "left": 52.800000000000004,
+        "top": 677.76,
+        "width": 864,
+        "height": 33.6
+      }
+    },
+    {
+      "name": "TextBox 45",
+      "text": "09",
+      "position": {
+        "left": 1130.88,
+        "top": 677.76,
+        "width": 96,
+        "height": 33.6
+      }
+    },
+    {
+      "name": "TextBox 46",
+      "text": "Data analysis and findings",
+      "position": {
+        "left": 52.800000000000004,
+        "top": 113.28,
+        "width": 1075.2,
+        "height": 81.60000000000001
+      }
+    },
+    {
+      "name": "TextBox 48",
+      "text": "Illustrative relative comparison based on documented behaviour — not vendor benchmark data",
+      "position": {
+        "left": 52.800000000000004,
+        "top": 405.12,
+        "width": 758.4,
+        "height": 33.6
+      }
+    },
+    {
+      "name": "Rectangle 49",
+      "text": "",
+      "position": {
+        "left": 62.400000000000006,
+        "top": 447.36,
+        "width": 26.880000000000003,
+        "height": 19.2
+      }
+    },
+    {
+      "name": "TextBox 50",
+      "text": "Security strength",
+      "position": {
+        "left": 96.96000000000001,
+        "top": 443.52000000000004,
+        "width": 211.20000000000002,
+        "height": 28.8
+      }
+    },
+    {
+      "name": "Rectangle 51",
+      "text": "",
+      "position": {
+        "left": 307.19989501312335,
+        "top": 447.36,
+        "width": 26.880000000000003,
+        "height": 19.2
+      }
+    },
+    {
+      "name": "TextBox 52",
+      "text": "Usability",
+      "position": {
+        "left": 341.75989501312336,
+        "top": 443.52000000000004,
+        "width": 211.20000000000002,
+        "height": 28.8
+      }
+    },
+    {
+      "name": "Rectangle 53",
+      "text": "",
+      "position": {
+        "left": 552,
+        "top": 447.36,
+        "width": 26.880000000000003,
+        "height": 19.2
+      }
+    },
+    {
+      "name": "TextBox 54",
+      "text": "Ease of deployment",
+      "position": {
+        "left": 586.5600000000001,
+        "top": 443.52000000000004,
+        "width": 211.20000000000002,
+        "height": 28.8
+      }
+    },
+    {
+      "name": "Rectangle 55",
+      "text": "",
+      "position": {
+        "left": 81.60000000000001,
+        "top": 573.503937007874,
+        "width": 32.64,
+        "height": 29.375958005249345
+      }
+    },
+    {
+      "name": "Rectangle 56",
+      "text": "",
+      "position": {
+        "left": 120,
+        "top": 524.5439370078741,
+        "width": 32.64,
+        "height": 78.33595800524935
+      }
+    },
+    {
+      "name": "Rectangle 57",
+      "text": "",
+      "position": {
+        "left": 158.4,
+        "top": 514.7519160104987,
+        "width": 32.64,
+        "height": 88.12797900262467
+      }
+    },
+    {
+      "name": "TextBox 58",
+      "text": "Perimeter",
+      "position": {
+        "left": 60.480000000000004,
+        "top": 607.6800000000001,
+        "width": 158.4,
+        "height": 52.800000000000004
+      }
+    },
+    {
+      "name": "Rectangle 59",
+      "text": "",
+      "position": {
+        "left": 268.8,
+        "top": 524.5439370078741,
+        "width": 32.64,
+        "height": 78.33595800524935
+      }
+    },
+    {
+      "name": "Rectangle 60",
+      "text": "",
+      "position": {
+        "left": 307.19989501312335,
+        "top": 534.3359580052494,
+        "width": 32.64,
+        "height": 68.54393700787402
+      }
+    },
+    {
+      "name": "Rectangle 61",
+      "text": "",
+      "position": {
+        "left": 345.5998950131234,
+        "top": 553.9200000000001,
+        "width": 32.64,
+        "height": 48.96
+      }
+    },
+    {
+      "name": "TextBox 62",
+      "text": "Micro-seg.",
+      "position": {
+        "left": 247.67989501312337,
+        "top": 607.6800000000001,
+        "width": 158.4,
+        "height": 52.800000000000004
+      }
+    },
+    {
+      "name": "Rectangle 63",
+      "text": "",
+      "position": {
+        "left": 456,
+        "top": 524.5439370078741,
+        "width": 32.64,
+        "height": 78.33595800524935
+      }
+    },
+    {
+      "name": "Rectangle 64",
+      "text": "",
+      "position": {
+        "left": 494.40000000000003,
+        "top": 544.1279790026247,
+        "width": 32.64,
+        "height": 58.75191601049869
+      }
+    },
+    {
+      "name": "Rectangle 65",
+      "text": "",
+      "position": {
+        "left": 532.8000000000001,
+        "top": 544.1279790026247,
+        "width": 32.64,
+        "height": 58.75191601049869
+      }
+    },
+    {
+      "name": "TextBox 66",
+      "text": "Continuous auth.",
+      "position": {
+        "left": 434.88,
+        "top": 607.6800000000001,
+        "width": 158.4,
+        "height": 52.800000000000004
+      }
+    },
+    {
+      "name": "Rectangle 67",
+      "text": "",
+      "position": {
+        "left": 643.2,
+        "top": 514.7519160104987,
+        "width": 32.64,
+        "height": 88.12797900262467
+      }
+    },
+    {
+      "name": "Rectangle 68",
+      "text": "",
+      "position": {
+        "left": 681.6,
+        "top": 534.3359580052494,
+        "width": 32.64,
+        "height": 68.54393700787402
+      }
+    },
+    {
+      "name": "Rectangle 69",
+      "text": "",
+      "position": {
+        "left": 720,
+        "top": 563.7119160104987,
+        "width": 32.64,
+        "height": 39.167979002624676
+      }
+    },
+    {
+      "name": "TextBox 70",
+      "text": "Policy engines",
+      "position": {
+        "left": 622.08,
+        "top": 607.6800000000001,
+        "width": 158.4,
+        "height": 52.800000000000004
+      }
+    },
+    {
+      "name": "Connector 71",
+      "text": "",
+      "position": {
+        "left": 62.400000000000006,
+        "top": 602.88,
+        "width": 739.2,
+        "height": 0
+      }
+    },
+    {
+      "name": "TextBox 72",
+      "text": "Key observation: policy engines and micro-segmentation contain breaches best; the perimeter is easiest to deploy but weakest once breached.\nIllustrative relative comparison based on documented behaviour — not vendor benchmark data.",
+      "position": {
+        "left": 840,
+        "top": 436.8,
+        "width": 388.8,
+        "height": 211.20000000000002
+      }
+    }
+  ],
+  "tables": [
+    {
+      "name": "Table 47",
+      "id": "48",
+      "rows": 5,
+      "cols": 5,
+      "keys": [
+        "context",
+        "data",
+        "type"
+      ]
+    }
+  ],
+  "charts": []
+}
+[
+  {
+    "index": 0,
+    "id": "sl/y90nupkv",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We are GRP-02, and our seminar topic is Zero Trust Architecture for Enterprise and Cloud-Native Environments. We will analyse micro-segmentation, continuous authentication and policy engines against traditional perimeter security. Our guide is Dr. Khyati Sharma.",
+    "elements": [
+      {
+        "id": "sh/9kr6lsfm",
+        "name": "TextBox 67",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/7q1kfudo",
+        "name": "TextBox 70",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/8ra1oze9",
+        "name": "TextBox 71",
+        "text": "01",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/ts32h4vu",
+        "name": "TextBox 72",
+        "text": "Zero Trust Architecture for Enterprise and Cloud-Native Environments",
+        "position": {
+          "left": 52.8,
+          "top": 129.6,
+          "width": 883.2,
+          "height": 163.2
+        },
+        "style": {
+          "fontSize": 45.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ylsjipw7",
+        "name": "TextBox 73",
+        "text": "Adarsh Gond — 23BCT0006\nPallavi Upadhyay — 23BCT0008\nHet Panchal — 23BCT0009\nAkshaan Pilkhania — 23BCT0011",
+        "position": {
+          "left": 52.8,
+          "top": 292.8,
+          "width": 883.2,
+          "height": 182.4
+        },
+        "style": {
+          "fontSize": 26.67,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/jm1kbuds",
+        "name": "TextBox 74",
+        "text": "B.Tech CSE, Semester VII  ·  Academic Year 2026–27",
+        "position": {
+          "left": 52.8,
+          "top": 481.92,
+          "width": 883.2,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/kna1kzed",
+        "name": "TextBox 75",
+        "text": "Guide: Dr. Khyati Sharma",
+        "position": {
+          "left": 52.8,
+          "top": 529.92,
+          "width": 883.2,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/loj2dkvy",
+        "name": "TextBox 76",
+        "text": "Sigma University · Faculty of Engineering and Technology",
+        "position": {
+          "left": 52.8,
+          "top": 577.92,
+          "width": 883.2,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "id": "sl/hwbqtkby",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We start with the core shift: the old model trusted everything inside the network wall. Zero Trust removes that assumption and verifies every request. Figure 1 shows the contrast — one wall versus a check at every door. Our central finding is that this contains breaches far better, at the cost of added complexity.",
+    "elements": [
+      {
+        "id": "sh/tw7ud0va",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/exgvmlcv",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/107uh0v6",
+        "name": "TextBox 45",
+        "text": "02",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/gzydovul",
+        "name": "TextBox 46",
+        "text": "Topic overview and abstract",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/v2lc36dw",
+        "name": "TextBox 47",
+        "text": "The perimeter is gone: cloud, SaaS and remote work moved users and data outside the office network.\nZero Trust: “never trust, always verify” — every access request is authenticated, authorised and encrypted, wherever it comes from.\nThis seminar: we analyse micro-segmentation, continuous authentication and policy engines against traditional perimeter security.\nCentral finding: Zero Trust cuts breach blast radius, but adds complexity — adopt in phases.",
+        "position": {
+          "left": 52.8,
+          "top": 190.08,
+          "width": 1174.08,
+          "height": 225.6
+        },
+        "style": {
+          "fontSize": 22,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0vq1o36x",
+        "name": "TextBox 49",
+        "text": "Traditional perimeter — “castle and moat”",
+        "position": {
+          "left": 91.2,
+          "top": 433.92,
+          "width": 513.6,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 18,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/1wzix87i",
+        "name": "Rounded Rectangle 50",
+        "text": "User",
+        "position": {
+          "left": 120,
+          "top": 494.4,
+          "width": 129.6,
+          "height": 59.52
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/et8zmto7",
+        "name": "Rounded Rectangle 51",
+        "text": "App",
+        "position": {
+          "left": 285.12,
+          "top": 494.4,
+          "width": 129.6,
+          "height": 59.52
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/zuh0vypc",
+        "name": "Rounded Rectangle 52",
+        "text": "Data",
+        "position": {
+          "left": 450.24,
+          "top": 494.4,
+          "width": 129.6,
+          "height": 59.52
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/c76hk361",
+        "name": "TextBox 53",
+        "text": "Inside the wall = trusted. One breach exposes everything.",
+        "position": {
+          "left": 91.2,
+          "top": 564.48,
+          "width": 513.6,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/q5ozitov",
+        "name": "TextBox 55",
+        "text": "Zero Trust — verify at every door",
+        "position": {
+          "left": 676.8,
+          "top": 433.92,
+          "width": 513.6,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 18,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/r6x0rypg",
+        "name": "Rounded Rectangle 56",
+        "text": "User ✓",
+        "position": {
+          "left": 705.6,
+          "top": 494.4,
+          "width": 129.6,
+          "height": 59.52
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/w3a1wn65",
+        "name": "Rounded Rectangle 57",
+        "text": "App ✓",
+        "position": {
+          "left": 870.72,
+          "top": 494.4,
+          "width": 129.6,
+          "height": 59.52
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/xoji5s7q",
+        "name": "Rounded Rectangle 58",
+        "text": "Data ✓",
+        "position": {
+          "left": 1035.84,
+          "top": 494.4,
+          "width": 129.6,
+          "height": 59.52
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/5kfipszu",
+        "name": "TextBox 59",
+        "text": "No implicit trust. Every request is checked, every time.",
+        "position": {
+          "left": 676.8,
+          "top": 564.48,
+          "width": 513.6,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/kj6hgny9",
+        "name": "TextBox 60",
+        "text": "Figure 1: Perimeter trust vs Zero Trust (original illustration)",
+        "position": {
+          "left": 52.8,
+          "top": 629.76,
+          "width": 1174.08,
+          "height": 30.72
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "italic": true,
+          "alignment": "center"
+        }
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "id": "sl/ofy9wn61",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We define the key terms first: perimeter security, Zero Trust and micro-segmentation. The relevance comes from how work changed — cloud and remote access dissolved the old boundary, so trusting the inside of a network no longer makes sense.",
+    "elements": [
+      {
+        "id": "sh/21szqxcb",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ds3ipcvy",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/qpczuhc7",
+        "name": "TextBox 45",
+        "text": "03",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/rql0nmds",
+        "name": "TextBox 46",
+        "text": "Engineering context and relevance",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0ve10ru9",
+        "name": "TextBox 47",
+        "text": "Perimeter security: firewalls and VPNs guard the network edge — “castle and moat”; inside is trusted.\nZero Trust: no implicit trust based on location; identity and device health decide every access.\nMicro-segmentation: splitting the network into small isolated zones so workloads cannot freely reach each other.\nThe trend: hybrid cloud, remote work and SaaS mean users, apps and data now live outside the office network.\nWho is affected: enterprises, cloud-native applications and the remote workforce.\nThe risk: once attackers get inside a perimeter, they can often move laterally with little resistance.",
+        "position": {
+          "left": 52.8,
+          "top": 196.8,
+          "width": 1174.08,
+          "height": 441.6
+        },
+        "style": {
+          "fontSize": 23.33,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "id": "sl/jyx0ra1s",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We frame the problem clearly: a single stolen password should not unlock an entire organisation. Our two objectives are to analyse the three Zero Trust pillars and then compare them honestly against the traditional perimeter model.",
+    "elements": [
+      {
+        "id": "sh/18nu50nu",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/qhcb6l47",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/dknu10ny",
+        "name": "TextBox 45",
+        "text": "04",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/sjut8vmd",
+        "name": "TextBox 46",
+        "text": "Problem statement and objectives",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/3elcv65w",
+        "name": "TextBox 47",
+        "text": "Problem: the perimeter model assumes “inside = safe”, so one compromised credential or device can expose the whole network.\nObjective 1: analyse micro-segmentation, continuous authentication and policy engines — how each works and what it protects.\nObjective 2: compare them against traditional perimeter security on security, usability, complexity and cost.\nScope: enterprise and cloud-native environments. Excludes reviews of individual endpoint security products.",
+        "position": {
+          "left": 52.8,
+          "top": 196.8,
+          "width": 1174.08,
+          "height": 441.6
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "id": "sl/i107q5of",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We base our seminar on three authoritative sources: the NIST definition, Google's real-world BeyondCorp deployment, and CISA's maturity model for phased adoption. The gap we noticed is practical migration guidance for mid-size organisations.",
+    "elements": [
+      {
+        "id": "sh/1kvi94re",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/2l4zip8j",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/povid4ra",
+        "name": "TextBox 45",
+        "text": "05",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/onmhkzqp",
+        "name": "TextBox 46",
+        "text": "Literature review",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/bqx0fe9g",
+        "name": "TextBox 47",
+        "text": "[1] NIST SP 800-207 (2020): defines Zero Trust architecture — policy engine, policy administrator and policy enforcement point.\n[2] Google BeyondCorp: production Zero Trust at scale, using user identity and device trust tiers instead of network location.\n[3] CISA Zero Trust Maturity Model: phased adoption across five pillars — identity, devices, networks, applications and data.\nResearch gap: guidance is strong on principles, but thinner on migration cost and complexity for mid-size enterprises.",
+        "position": {
+          "left": 52.8,
+          "top": 196.8,
+          "width": 1174.08,
+          "height": 441.6
+        },
+        "style": {
+          "fontSize": 23.33,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "id": "sl/x8f69ofe",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We explain our method: authoritative published sources, then a criteria-based comparison. We are transparent that our charts are illustrative, based on documented behaviour, not on benchmarks we ran ourselves.",
+    "elements": [
+      {
+        "id": "sh/of2tcvy9",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/fq9cfqxc",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/0r2t8vyx",
+        "name": "TextBox 45",
+        "text": "06",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/1sbuh0fi",
+        "name": "TextBox 46",
+        "text": "Research method and evidence collection",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ql0b21gv",
+        "name": "TextBox 47",
+        "text": "Search: NIST, CISA and Google research publications on Zero Trust, reviewed in December 2026.\nEvidence: published architectures, the CISA maturity model and documented production deployments.\nAnalysis: criteria-based comparison — trust basis, breach containment, user friction and complexity.\nEthics: all sources are attributed; illustrative comparisons are clearly labelled as such.",
+        "position": {
+          "left": 52.8,
+          "top": 196.8,
+          "width": 1174.08,
+          "height": 441.6
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "id": "sl/gnmp4jqx",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We introduce the four approaches we compare. Figure 2 shows the three Zero Trust pillars we analyse — micro-segmentation, continuous authentication and the policy engine — standing on a foundation of identity, devices and data.",
+    "elements": [
+      {
+        "id": "sh/ulc7qdsj",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/9k3qx8ry",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/mxc7mts7",
+        "name": "TextBox 45",
+        "text": "07",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/7yl8vy9s",
+        "name": "TextBox 46",
+        "text": "Existing solutions and technologies",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/sfy907ah",
+        "name": "TextBox 47",
+        "text": "Traditional perimeter: firewalls and VPNs; trust is based on network location.\nMicro-segmentation: isolates workloads into small zones, limiting lateral movement after a breach.\nContinuous authentication: MFA, device posture checks and risk-based re-verification during the session.\nPolicy engines: central rules decide allow or deny for every request, e.g. identity-aware proxies.\nComparison criteria: breach containment, user friction, complexity and cost.",
+        "position": {
+          "left": 52.8,
+          "top": 196.8,
+          "width": 686.4,
+          "height": 422.4
+        },
+        "style": {
+          "fontSize": 22,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/tg7q9sr2",
+        "name": "Trapezoid 48",
+        "text": "ZERO TRUST",
+        "position": {
+          "left": 796.8,
+          "top": 209.28,
+          "width": 388.8,
+          "height": 59.52
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/na9sz6tk",
+        "name": "Rounded Rectangle 49",
+        "text": "Micro-\nsegmentation",
+        "position": {
+          "left": 799.68,
+          "top": 286.08,
+          "width": 119.04,
+          "height": 225.6
+        },
+        "style": {
+          "fontSize": 13.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/betc36tg",
+        "name": "Rounded Rectangle 53",
+        "text": "Continuous\nauthentication",
+        "position": {
+          "left": 936,
+          "top": 286.08,
+          "width": 119.04,
+          "height": 225.6
+        },
+        "style": {
+          "fontSize": 13.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/ripsrmtc",
+        "name": "Rounded Rectangle 57",
+        "text": "Policy\nengine",
+        "position": {
+          "left": 1072.32,
+          "top": 286.08,
+          "width": 119.04,
+          "height": 225.6
+        },
+        "style": {
+          "fontSize": 13.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/gbq5ojih",
+        "name": "Rounded Rectangle 61",
+        "text": "Identity · Devices · Data",
+        "position": {
+          "left": 787.2,
+          "top": 526.08,
+          "width": 408,
+          "height": 40.32
+        },
+        "style": {
+          "fontSize": 16.67,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/hczmhoz2",
+        "name": "TextBox 62",
+        "text": "Figure 2: The three pillars analysed (original illustration)",
+        "position": {
+          "left": 753.6,
+          "top": 577.92,
+          "width": 475.2,
+          "height": 57.6
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "italic": true,
+          "alignment": "center"
+        }
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "id": "sl/fu1gfa1s",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We walk through the NIST access flow: the user hits a policy enforcement point, which asks the policy engine for a decision. The engine checks identity, device health and threat signals before allowing access — and keeps monitoring the session afterwards.",
+    "elements": [
+      {
+        "id": "sh/pwjqho7u",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/up872987",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/hsjqd47y",
+        "name": "TextBox 45",
+        "text": "08",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/grap4zqd",
+        "name": "TextBox 46",
+        "text": "Technical working and architecture",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/72ho7upg",
+        "name": "Rounded Rectangle 47",
+        "text": "User / Device",
+        "position": {
+          "left": 52.8,
+          "top": 209.28,
+          "width": 266.88,
+          "height": 113.28
+        },
+        "style": {
+          "fontSize": 19.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/6187yp8b",
+        "name": "TextBox 48",
+        "text": "requests access",
+        "position": {
+          "left": 52.8,
+          "top": 328.32,
+          "width": 266.88,
+          "height": 30.72
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/xwvelwj2",
+        "name": "Rounded Rectangle 50",
+        "text": "Policy Enforcement\nPoint",
+        "position": {
+          "left": 355.2,
+          "top": 209.28,
+          "width": 266.88,
+          "height": 113.28
+        },
+        "style": {
+          "fontSize": 19.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/at4vq1kr",
+        "name": "TextBox 51",
+        "text": "gateway / proxy",
+        "position": {
+          "left": 355.2,
+          "top": 328.32,
+          "width": 266.88,
+          "height": 30.72
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/kjmdwbit",
+        "name": "Rounded Rectangle 53",
+        "text": "Policy Engine +\nAdministrator",
+        "position": {
+          "left": 657.6,
+          "top": 209.28,
+          "width": 266.88,
+          "height": 113.28
+        },
+        "style": {
+          "fontSize": 19.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/lkvepgje",
+        "name": "TextBox 54",
+        "text": "decides allow / deny",
+        "position": {
+          "left": 657.6,
+          "top": 328.32,
+          "width": 266.88,
+          "height": 30.72
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/zidwn618",
+        "name": "Rounded Rectangle 56",
+        "text": "Application /\nData Resource",
+        "position": {
+          "left": 960,
+          "top": 209.28,
+          "width": 266.88,
+          "height": 113.28
+        },
+        "style": {
+          "fontSize": 19.33,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/0n2dkr2p",
+        "name": "TextBox 57",
+        "text": "protected asset",
+        "position": {
+          "left": 960,
+          "top": 328.32,
+          "width": 266.88,
+          "height": 30.72
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/1obudcju",
+        "name": "Rounded Rectangle 58",
+        "text": "Identity provider",
+        "position": {
+          "left": 436.8,
+          "top": 401.28,
+          "width": 206.4,
+          "height": 55.68
+        },
+        "style": {
+          "fontSize": 16.67,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/gjuto3ud",
+        "name": "Rounded Rectangle 60",
+        "text": "Device inventory",
+        "position": {
+          "left": 662.4,
+          "top": 401.28,
+          "width": 206.4,
+          "height": 55.68
+        },
+        "style": {
+          "fontSize": 16.67,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/uhsbmtc7",
+        "name": "Rounded Rectangle 62",
+        "text": "Threat intelligence",
+        "position": {
+          "left": 888,
+          "top": 401.28,
+          "width": 206.4,
+          "height": 55.68
+        },
+        "style": {
+          "fontSize": 16.67,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/4nutsnu9",
+        "name": "TextBox 64",
+        "text": "Trust signals →",
+        "position": {
+          "left": 52.8,
+          "top": 379.2,
+          "width": 345.6,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 16.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "italic": true,
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/3mlcjit4",
+        "name": "TextBox 65",
+        "text": "Input: access request plus identity, device-health and risk signals.\nProcessing: the policy engine evaluates every request; output is allow/deny with continuous session monitoring.\nAssumption: a strong identity foundation — without it, Zero Trust cannot work.",
+        "position": {
+          "left": 52.8,
+          "top": 481.92,
+          "width": 1174.08,
+          "height": 139.2
+        },
+        "style": {
+          "fontSize": 20.67,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/2lcbqdcj",
+        "name": "TextBox 66",
+        "text": "Figure 3: Zero Trust access flow (original illustration, based on NIST SP 800-207)",
+        "position": {
+          "left": 52.8,
+          "top": 629.76,
+          "width": 1174.08,
+          "height": 30.72
+        },
+        "style": {
+          "fontSize": 16,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "italic": true,
+          "alignment": "center"
+        }
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "id": "sl/udsvah03",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We compare the four approaches in the table and chart. The pattern is clear: Zero Trust pillars are much stronger on containment, while the perimeter only wins on simplicity. We stress that these are illustrative relative indices from documented behaviour, not benchmark measurements.",
+    "elements": [
+      {
+        "id": "sh/903ml8be",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/u1cnedcz",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/h43mp8ba",
+        "name": "TextBox 45",
+        "text": "09",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/w3u5g3u5",
+        "name": "TextBox 46",
+        "text": "Data analysis and findings",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "tb/cvqt4zyt",
+        "name": "Table 47",
+        "text": "Approach\tTrust basis\tBreach containment\tUser friction\tComplexity\nTraditional perimeter\tNetwork location\tWeak — flat inside\tLow (VPN login)\tLow\nMicro-segmentation\tWorkload identity\tStrong — small zones\tVery low\tHigh\nContinuous authentication\tIdentity + device + risk\tStrong — session checks\tMedium (MFA prompts)\tMedium\nPolicy engines\tPer-request policy\tStrongest — deny by default\tLow–medium\tHigh",
+        "position": {
+          "left": 52.8,
+          "top": 190.08,
+          "width": 1174.08,
+          "height": 196.8
+        }
+      },
+      {
+        "id": "sh/i5cnidcv",
+        "name": "TextBox 48",
+        "text": "Illustrative relative comparison based on documented behaviour — not vendor benchmark data",
+        "position": {
+          "left": 52.8,
+          "top": 405.12,
+          "width": 758.4,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 16.67,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "italic": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/1wnm1sru",
+        "name": "TextBox 50",
+        "text": "Security strength",
+        "position": {
+          "left": 96.96,
+          "top": 443.52,
+          "width": 211.2,
+          "height": 28.8
+        },
+        "style": {
+          "fontSize": 15.33,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/fa54zi9o",
+        "name": "TextBox 52",
+        "text": "Usability",
+        "position": {
+          "left": 341.76,
+          "top": 443.52,
+          "width": 211.2,
+          "height": 28.8
+        },
+        "style": {
+          "fontSize": 15.33,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/t8nmx8ri",
+        "name": "TextBox 54",
+        "text": "Ease of deployment",
+        "position": {
+          "left": 586.56,
+          "top": 443.52,
+          "width": 211.2,
+          "height": 28.8
+        },
+        "style": {
+          "fontSize": 15.33,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/5432t8rm",
+        "name": "TextBox 58",
+        "text": "Perimeter",
+        "position": {
+          "left": 60.48,
+          "top": 607.68,
+          "width": 158.4,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 14,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/yx4j2pkj",
+        "name": "TextBox 62",
+        "text": "Micro-seg.",
+        "position": {
+          "left": 247.68,
+          "top": 607.68,
+          "width": 158.4,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 14,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/atkjypkn",
+        "name": "TextBox 66",
+        "text": "Continuous auth.",
+        "position": {
+          "left": 434.88,
+          "top": 607.68,
+          "width": 158.4,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 14,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/ze9gzqh0",
+        "name": "TextBox 70",
+        "text": "Policy engines",
+        "position": {
+          "left": 622.08,
+          "top": 607.68,
+          "width": 158.4,
+          "height": 52.8
+        },
+        "style": {
+          "fontSize": 14,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "center"
+        }
+      },
+      {
+        "id": "sh/10ry1gz6",
+        "name": "TextBox 72",
+        "text": "Key observation: policy engines and micro-segmentation contain breaches best; the perimeter is easiest to deploy but weakest once breached.\nIllustrative relative comparison based on documented behaviour — not vendor benchmark data.",
+        "position": {
+          "left": 840,
+          "top": 436.8,
+          "width": 388.8,
+          "height": 211.2
+        },
+        "style": {
+          "fontSize": 19.33,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "id": "sl/m90b6t0r",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We discuss the honest tradeoffs: Zero Trust is more secure but harder to deploy, especially with legacy applications. We also state our limitation clearly — this is a documentation-based comparison, not a live deployment test.",
+    "elements": [
+      {
+        "id": "sh/xo7ytkzy",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/ip0f2p0j",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/5cryx4za",
+        "name": "TextBox 45",
+        "text": "10",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/kbix4zyp",
+        "name": "TextBox 46",
+        "text": "Discussion and limitations",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/7e9gzuhg",
+        "name": "TextBox 47",
+        "text": "What findings mean: trust must move from network location to identity, device and per-request policy.\nTradeoffs: deployment complexity, legacy apps that assume a trusted network, and per-request check overhead.\nUser friction: clumsy authentication prompts hurt adoption; risk-based checks keep friction low.\nLimitation: our comparison is documentation-based — we did not test a live Zero Trust deployment.\nUnresolved: a practical migration path for legacy systems that cannot support modern identity.",
+        "position": {
+          "left": 52.8,
+          "top": 196.8,
+          "width": 1174.08,
+          "height": 441.6
+        },
+        "style": {
+          "fontSize": 23.33,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "id": "sl/jetc3ut0",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We look ahead: AI risk scoring, passkeys and ZTNA are making Zero Trust easier to adopt. The next step for validation is pilot deployments that measure real containment and user-experience numbers.",
+    "elements": [
+      {
+        "id": "sh/5sjah872",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/u18bit8f",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/h4zado76",
+        "name": "TextBox 45",
+        "text": "11",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/g3qtkj6l",
+        "name": "TextBox 46",
+        "text": "Future scope and innovations",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/fy1cnipk",
+        "name": "TextBox 47",
+        "text": "AI-driven risk scoring: adaptive access decisions that learn normal behaviour and flag anomalies in real time.\nPasswordless authentication: passkeys remove the weakest link — reusable passwords and phishing.\nZTNA replacing VPNs: Zero Trust Network Access gives per-application access instead of whole-network access.\nContinuous diagnostics: CDM integration feeds live device health into every policy decision.\nValidation needed: pilot deployments with measured breach-containment and user-friction metrics.",
+        "position": {
+          "left": 52.8,
+          "top": 196.8,
+          "width": 1174.08,
+          "height": 441.6
+        },
+        "style": {
+          "fontSize": 23.33,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "id": "sl/8f2psfyx",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We conclude that Zero Trust is the right direction for modern enterprises, provided it is adopted in phases. Identity comes first; each pillar then reduces the blast radius of any single compromise.",
+    "elements": [
+      {
+        "id": "sh/d8nqxkf2",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/i1c7i5wf",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/5436t0fq",
+        "name": "TextBox 45",
+        "text": "12",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/43upkve5",
+        "name": "TextBox 46",
+        "text": "Conclusion",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/nyp83ud4",
+        "name": "TextBox 47",
+        "text": "Answer: for cloud-native and hybrid enterprises, Zero Trust clearly beats perimeter security.\nStrongest finding: micro-segmentation plus policy engines cut lateral movement the most after a breach.\nKey limitation: migration complexity and cost, especially for legacy systems.\nTakeaway: adopt in phases using the maturity pillars — identity first, then devices, networks, applications and data.",
+        "position": {
+          "left": 52.8,
+          "top": 196.8,
+          "width": 1174.08,
+          "height": 441.6
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "id": "sl/hgzapcr6",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We list our sources: the NIST Zero Trust publication, Google's BeyondCorp research, and CISA's maturity model. All figures in this presentation are original illustrations based on these sources.",
+    "elements": [
+      {
+        "id": "sh/03e1wjm1",
+        "name": "TextBox 41",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/n6pkrelc",
+        "name": "TextBox 44",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/8ry10jmx",
+        "name": "TextBox 45",
+        "text": "13",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/9s72to3i",
+        "name": "TextBox 46",
+        "text": "References",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 1075.2,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/atgj2t43",
+        "name": "TextBox 47",
+        "text": "[1] NIST, “Zero Trust Architecture”, Special Publication 800-207, 2020. nvlpubs.nist.gov\n[2] Google, “BeyondCorp: A New Approach to Enterprise Security”, research.google\n[3] CISA, “Zero Trust Maturity Model”, cisa.gov, accessed December 2026.\n[4] NIST, “Zero Trust Architecture” project page, csrc.nist.gov, accessed December 2026.",
+        "position": {
+          "left": 52.8,
+          "top": 196.8,
+          "width": 1174.08,
+          "height": 441.6
+        },
+        "style": {
+          "fontSize": 22.67,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "left"
+        }
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "id": "sl/6lsnupw7",
+    "title": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+    "layout": {
+      "id": "ly/07y1cjyt",
+      "name": "Blank"
+    },
+    "notes": "We thank our guide Dr. Khyati Sharma and everyone for listening. We welcome questions. Our suggested answer to the discussion prompt: start with identity — MFA and continuous authentication — because it is the foundation every other pillar depends on, then add micro-segmentation for the most critical workloads.",
+    "elements": [
+      {
+        "id": "sh/xcfip4jy",
+        "name": "TextBox 67",
+        "text": "SIGMA UNIVERSITY  /  FACULTY OF ENGINEERING AND TECHNOLOGY",
+        "position": {
+          "left": 52.8,
+          "top": 32.64,
+          "width": 1008,
+          "height": 38.4
+        },
+        "style": {
+          "fontSize": 17.33,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/n6to3qdk",
+        "name": "TextBox 70",
+        "text": "7BSR01 Seminar  |  Group academic presentation (GRP-02)",
+        "position": {
+          "left": 52.8,
+          "top": 677.76,
+          "width": 864,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/o72pcve5",
+        "name": "TextBox 71",
+        "text": "14",
+        "position": {
+          "left": 1130.88,
+          "top": 677.76,
+          "width": 96,
+          "height": 33.6
+        },
+        "style": {
+          "fontSize": 14.67,
+          "typeface": "Calibri",
+          "color": "#607D8B",
+          "alignment": "right"
+        }
+      },
+      {
+        "id": "sh/98b65gvq",
+        "name": "TextBox 72",
+        "text": "Thank You",
+        "position": {
+          "left": 52.8,
+          "top": 113.28,
+          "width": 864,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 40,
+          "typeface": "Calibri",
+          "color": "#16324A",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/e10761w3",
+        "name": "TextBox 73",
+        "text": "Zero Trust Architecture for Enterprise and Cloud-Native Environments",
+        "position": {
+          "left": 52.8,
+          "top": 201.6,
+          "width": 864,
+          "height": 57.6
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/z29oz6do",
+        "name": "TextBox 74",
+        "text": "Adarsh Gond — 23BCT0006\nPallavi Upadhyay — 23BCT0008\nHet Panchal — 23BCT0009\nAkshaan Pilkhania — 23BCT0011",
+        "position": {
+          "left": 52.8,
+          "top": 283.2,
+          "width": 864,
+          "height": 153.6
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/03ip8be9",
+        "name": "TextBox 75",
+        "text": "Guide: Dr. Khyati Sharma",
+        "position": {
+          "left": 52.8,
+          "top": 443.52,
+          "width": 864,
+          "height": 43.2
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "bold": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/14r61gve",
+        "name": "TextBox 76",
+        "text": "Discussion: For a mid-size enterprise still on VPN-based perimeter security, which Zero Trust pillar should be adopted first — and why?",
+        "position": {
+          "left": 52.8,
+          "top": 501.12,
+          "width": 854.4,
+          "height": 81.6
+        },
+        "style": {
+          "fontSize": 20,
+          "typeface": "Calibri",
+          "color": "#4A6572",
+          "italic": true,
+          "alignment": "left"
+        }
+      },
+      {
+        "id": "sh/qdg721wr",
+        "name": "TextBox 77",
+        "text": "Questions and discussion are welcome.",
+        "position": {
+          "left": 52.8,
+          "top": 593.28,
+          "width": 864,
+          "height": 48
+        },
+        "style": {
+          "fontSize": 24,
+          "typeface": "Calibri",
+          "color": "#263238",
+          "alignment": "left"
+        }
+      }
+    ]
+  }
+]
